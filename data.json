@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-26T09:43:29.201390+00:00",
+ "updated": "2026-12-26T09:51:00.696220+00:00",
  "errors": [],
+ "counts": {
+  "Epic": 0,
+  "Steam": 0,
+  "GamerPower": 35
+ },
+ "diag": {
+  "Epic": [
+   {
+    "title": "DEATHLOOP",
+    "type": "OTHERS",
+    "original": 0,
+    "discount": 0,
+    "offers": [
+     [
+      "2026-12-25T16:00:00.000Z",
+      "2026-12-26T16:00:00.000Z",
+      0
+     ]
+    ]
+   },
+   {
+    "title": "Mystery Game 11 - Holiday Sale 2026",
+    "type": "OTHERS",
+    "original": 0,
+    "discount": 0,
+    "offers": [
+     [
+      "2026-12-26T16:00:00.000Z",
+      "2026-12-27T16:00:00.000Z",
+      0
+     ]
+    ]
+   }
+  ],
+  "Steam": {
+   "html": 2556,
+   "rows": 1
+  }
+ },
  "games": [
   {
    "source": "GamerPower",
@@ -10,7 +49,10 @@
    "image": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
    "price": "$2.99",
    "start": null,
-   "end": "2027-01-02T23:59:00+00:00"
+   "end": "2027-01-02T23:59:00+00:00",
+   "summary": "Together After Dark est une expérience de jeu d'horreur coopératif à 4 joueurs qui vous entraînera, avec vos amis, dans un voyage glaçant vers l'inconnu. Plongez dans une forêt sombre et dangereuse remplie de mystères troublants et d'énergies maléfiques.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -20,7 +62,10 @@
    "image": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
    "price": "$9.99",
    "start": null,
-   "end": "2026-12-29T23:59:00+00:00"
+   "end": "2026-12-29T23:59:00+00:00",
+   "summary": "A first-person folk horror story about a scammer exorcist priest trapped in a cursed 19th-century village. Investigate the seven deadly sins by day and survive the forest spirits that hunt you at night.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -30,7 +75,10 @@
    "image": "https://www.gamerpower.com/offers/1b/6841b32328955.jpg",
    "price": "$59.99",
    "start": null,
-   "end": "2026-12-26T23:59:00+00:00"
+   "end": "2026-12-26T23:59:00+00:00",
+   "summary": "DEATHLOOP est un FPS next-gen d'Arkane Lyon, le studio acclamé à l'origine de Dishonored. Dans DEATHLOOP, deux assassins rivaux sont piégés dans une mystérieuse boucle temporelle sur l'île de Blackreef, condamnés à répéter la même journée pour l'éternité.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -40,7 +88,10 @@
    "image": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
    "price": "$19.99",
    "start": null,
-   "end": "2026-12-28T23:59:00+00:00"
+   "end": "2026-12-28T23:59:00+00:00",
+   "summary": "Memoria is free on GOG right now, DRM-free to keep. Memoria is a point-and-click fantasy adventure set in The Dark Eye universe, following two heroes separated by 500 years.",
+   "summary_lang": "en",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -50,7 +101,10 @@
    "image": "https://www.gamerpower.com/offers/1b/6b2e83d619786.jpg",
    "price": "$3.50",
    "start": null,
-   "end": "2027-01-01T23:59:00+00:00"
+   "end": "2027-01-01T23:59:00+00:00",
+   "summary": "A serial killer nicknamed \"The Hotdog Killer\" is suffocating victims on the streets. Recruited by an FBI agent, you must run your late-night hotdog cart and closely observe suspicious customer behavior to identify the murderer before he strikes again.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -60,7 +114,10 @@
    "image": "https://www.gamerpower.com/offers/1b/6b2e85f969f1b.jpg",
    "price": "$5.00",
    "start": null,
-   "end": "2027-01-05T23:59:00+00:00"
+   "end": "2027-01-05T23:59:00+00:00",
+   "summary": "Labyrinthine Dreams is a short puzzle game about overcoming the scars of the past and following the right path, even in the face of overwhelming challenges.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -70,7 +127,10 @@
    "image": "https://www.gamerpower.com/offers/1b/6b2e829d24553.jpg",
    "price": "$1.99",
    "start": null,
-   "end": "2027-01-05T23:59:00+00:00"
+   "end": "2027-01-05T23:59:00+00:00",
+   "summary": "What happened to Squad 7 is a military visual novel where you will decide the outcome of the world, what members of the cast live and die, and Orion, the Frontman of Squad 7 which you play as. Will you follow orders? Or will you dig deeper beyond what you're given clearance?",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -80,7 +140,10 @@
    "image": "https://www.gamerpower.com/offers/1b/6079878af2b57.jpg",
    "price": "$6.99",
    "start": null,
-   "end": null
+   "end": null,
+   "summary": "Exit Limbo : Opening is the first chapter of a neo-retro side-scrolling beat ’em up with adventure elements, elaborated fighting mechanics, memorable enemies and a truly unique setting and visual art style",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -90,7 +153,10 @@
    "image": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg",
    "price": "$11.99",
    "start": null,
-   "end": "2026-12-31T23:59:00+00:00"
+   "end": "2026-12-31T23:59:00+00:00",
+   "summary": "Calico is a day-in-the-life community sim game where you are given an important and adorable task: rebuild the town’s cat café and fill it with cute and cuddly creatures! Build up your café by filling it with cute furniture, fun decorations, yummy pastries, and get it bustling with animals again!",
+   "summary_lang": "fr",
+   "mobile": true
   },
   {
    "source": "GamerPower",
@@ -100,7 +166,10 @@
    "image": "https://www.gamerpower.com/offers/1b/6a456f543d3c9.jpg",
    "price": "$3.99",
    "start": null,
-   "end": "2026-12-31T23:59:00+00:00"
+   "end": "2026-12-31T23:59:00+00:00",
+   "summary": "Nightbell est un jeu d’horreur à la première personne, se déroulant la veille de Noël du point de vue d’un garçon resté à la maison avec sa mère.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -110,7 +179,10 @@
    "image": "https://www.gamerpower.com/offers/1b/6a27eafa35794.jpg",
    "price": "$5.99",
    "start": null,
-   "end": "2026-12-31T23:59:00+00:00"
+   "end": "2026-12-31T23:59:00+00:00",
+   "summary": "Dire Echo est un walking simulator d’horreur psychologique qui plonge les joueurs dans l’atmosphère étrange et oppressante de l’espace profond abandonné.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -120,7 +192,10 @@
    "image": "https://www.gamerpower.com/offers/1b/69fe517a04b6a.jpg",
    "price": "$1.99",
    "start": null,
-   "end": "2027-01-01T23:59:00+00:00"
+   "end": "2027-01-01T23:59:00+00:00",
+   "summary": "Welcome to Liminal Lane. A short, single player, first person, atmospheric walking simulator. A nostalgic, surreal experience exploring Liminal Spaces. Uncover the secrets of Liminal Lane and escape the Lucid Dreams and Haunting Nightmares.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -130,7 +205,10 @@
    "image": "https://www.gamerpower.com/offers/1b/6b2e80da49f74.jpg",
    "price": "$3.14",
    "start": null,
-   "end": "2027-01-05T23:59:00+00:00"
+   "end": "2027-01-05T23:59:00+00:00",
+   "summary": "Easy as Pi is a challenging speed-running game where you only have 3.14 seconds to beat each level! Traverse through different areas and collect P.I.E.S. all while zooming around at the speed of Pi!",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -140,7 +218,10 @@
    "image": "https://www.gamerpower.com/offers/1b/62e41a3c35b09.jpg",
    "price": "$4.99",
    "start": null,
-   "end": "2027-01-05T23:59:59+00:00"
+   "end": "2027-01-05T23:59:59+00:00",
+   "summary": "Assassin at Crimson Keep is a short, point and click visual novel set in a dark, quasi-fantasy world. After a botched assassination attempt, you pursue the King into his lair known as the Crimson Keep. Your small choices can have great consequences, either for good or for evil.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -150,7 +231,10 @@
    "image": "https://www.gamerpower.com/offers/1b/6aa2ad0a69420.jpg",
    "price": "$3.00",
    "start": null,
-   "end": "2027-01-01T23:59:00+00:00"
+   "end": "2027-01-01T23:59:00+00:00",
+   "summary": "Take a break from life and enjoy a Liminal Space Holiday. A Relaxing Liminal Space Adventure full of Beautiful Atmospheric Nostalgic Locations and Artwork.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -160,7 +244,10 @@
    "image": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
    "price": "$6.99",
    "start": null,
-   "end": "2026-12-31T23:59:59+00:00"
+   "end": "2026-12-31T23:59:59+00:00",
+   "summary": "\"Madness Inside\"\" immerses you in the dark depths of an abandoned psychiatric hospital, where horrifying experiments were once conducted. Police Lieutenant Vic Voight, in pursuit of a dangerous criminal, unexpectedly finds himself trapped in this nightmarish place.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -170,7 +257,10 @@
    "image": "https://www.gamerpower.com/offers/1b/69e7686e9561b.jpg",
    "price": "$2.99",
    "start": null,
-   "end": "2027-01-01T23:59:00+00:00"
+   "end": "2027-01-01T23:59:00+00:00",
+   "summary": "Welcome to The Lost Painter, A single player, first person, atmospheric walking simulator exploring liminal spaces. Enter your Paintings and explore a world full of mystery and Horror. Storm the beaches of Normandy, Get lost in the Backroooms and Survive the Devils Labyrinth.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -180,7 +270,10 @@
    "image": "https://www.gamerpower.com/offers/1b/69299d3b3bc10.jpg",
    "price": "$2.99",
    "start": null,
-   "end": "2027-01-05T23:59:00+00:00"
+   "end": "2027-01-05T23:59:00+00:00",
+   "summary": "An echidna wakes up one day to find its cozy burrow turned into a giant maze by an evil mole gang! Solve puzzles to progress through the burrow, defeat the mole gang, and escape to freedom in this Sokoban-inspired puzzler.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -190,7 +283,10 @@
    "image": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg",
    "price": "$6.99",
    "start": null,
-   "end": "2027-01-03T23:59:00+00:00"
+   "end": "2027-01-03T23:59:00+00:00",
+   "summary": "Some deliveries are heavier than others. Courier of the Dead is a slow-burn psychological adventure game where you carry messages from the dead so their souls can finally rest. It is free to keep on the Epic Games Store for a limited time, so grab it before this route closes for good!",
+   "summary_lang": "en",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -200,7 +296,10 @@
    "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
    "price": "$4.99",
    "start": null,
-   "end": "2026-12-31T23:59:00+00:00"
+   "end": "2026-12-31T23:59:00+00:00",
+   "summary": "A simple, yet challenging, 2D platforming game based in a world of exploration and hope.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -210,7 +309,10 @@
    "image": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
    "price": "$2.99",
    "start": null,
-   "end": "2027-01-05T23:59:59+00:00"
+   "end": "2027-01-05T23:59:59+00:00",
+   "summary": "Naviguez dans des labyrinthes psychédéliques sur des rythmes électorniques. Imaginez un mélange entre Super Meat Boy et Geometry Wars.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -220,7 +322,10 @@
    "image": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg",
    "price": "$4.99",
    "start": null,
-   "end": "2027-01-09T23:59:00+00:00"
+   "end": "2027-01-09T23:59:00+00:00",
+   "summary": "Claim PInlody Midnight Gold for free on Epic Games Store! PInlody Midnight Gold is a 2d pinball game.",
+   "summary_lang": "en",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -230,7 +335,10 @@
    "image": "https://www.gamerpower.com/offers/1b/6b1a056d75138.jpg",
    "price": "$4.99",
    "start": null,
-   "end": "2027-01-09T23:59:00+00:00"
+   "end": "2027-01-09T23:59:00+00:00",
+   "summary": "Download Wondering Heart for free via Epic Games Store! Wondering Heart is a 2d casual picture puzzle game with 21 illustrated scenes, Check it out!",
+   "summary_lang": "en",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -240,7 +348,10 @@
    "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
    "price": "$6.99",
    "start": null,
-   "end": "2026-12-31T23:59:00+00:00"
+   "end": "2026-12-31T23:59:00+00:00",
+   "summary": "Rulebound est un jeu incrémental d’horreur surréaliste où votre survie dépend de votre attention. Piégé dans le Vide, jouez à fusionner des disques sur un vieux téléviseur à tube. Achetez des améliorations et forgez 3 Disques d’Or tout en surveillant les entités dans l’ombre.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -250,7 +361,10 @@
    "image": "https://www.gamerpower.com/offers/1b/68fcca241e9d0.jpg",
    "price": "$0.99",
    "start": null,
-   "end": null
+   "end": null,
+   "summary": "Guidez vos compagnons copieurs dans des puzzles de plateformes et de logique. Utilisez téléporteurs, portes et blocs cassables pour atteindre la sortie de chaque niveau tout en protégeant vos alliés des fosses et des pièges.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -260,7 +374,10 @@
    "image": "https://www.gamerpower.com/offers/1b/69061997da81d.jpg",
    "price": "$4.99",
    "start": null,
-   "end": null
+   "end": null,
+   "summary": "Ma Sorcière la plus sombre est une arène de survie où vous, en tant que mage de l'Ordre de la Lumière, combattez des hordes de monstres hérétiques, essayant de nettoyer la terre de la peste.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -270,7 +387,10 @@
    "image": "https://www.gamerpower.com/offers/1b/69024dade7c16.jpg",
    "price": "$4.99",
    "start": null,
-   "end": null
+   "end": null,
+   "summary": "Ancient Evil est un jeu de rôle tactique avec des éléments de puzzle dans lequel vous devez passer par des tests cruels et gagner une bataille décisive avec l'ennemi. Utilisez des armes, des armures et des potions, surmontez les pièges et résolvez les défis sur le chemin de la victoire!",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -280,7 +400,10 @@
    "image": "https://www.gamerpower.com/offers/1b/68f91bd81c328.jpg",
    "price": "$29.99",
    "start": null,
-   "end": null
+   "end": null,
+   "summary": "Plongez dans le monde des énigmes sombres et des mystères anciens. Résolvez des énigmes, explorez des pièces sombres et résolvez des secrets pour survivre dans cet endroit effrayant et mystérieux. Où chacune de vos décisions compte.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -290,7 +413,10 @@
    "image": "https://www.gamerpower.com/offers/1b/68f40b259de93.jpg",
    "price": "$29.99",
    "start": null,
-   "end": null
+   "end": null,
+   "summary": "Aider le jeune plombier retenir l'eau dans la bonne direction aussi vite que vous le pouvez.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -300,7 +426,10 @@
    "image": "https://www.gamerpower.com/offers/1b/68efabd65f913.jpg",
    "price": "$29.99",
    "start": null,
-   "end": null
+   "end": null,
+   "summary": "Become the battle lamb you were born to be! Battle Ram is free this week on IndieGala, download it now! Battle Ram is a 2d action-packed game with lambs and battling robots.",
+   "summary_lang": "en",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -310,7 +439,10 @@
    "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg",
    "price": "$9.99",
    "start": null,
-   "end": null
+   "end": null,
+   "summary": "Affrontez des hordes colossales et déchaînez des pouvoirs qui noient l'écran sous le chaos. Plongez dans la plus forte densité d'ennemis de tous les ARPG 3D et massacrez-les tous. Pouvoirs épiques, builds sur mesure et possibilités infinies dans un ARPG survolté.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -320,7 +452,10 @@
    "image": "https://www.gamerpower.com/offers/1b/69ca788f5d0d4.jpg",
    "price": "$1.99",
    "start": null,
-   "end": "2027-01-01T23:59:00+00:00"
+   "end": "2027-01-01T23:59:00+00:00",
+   "summary": "Ever wondered what it is like to experience Sleep Paralysis? A Single player Phycological Horror Walking Simulator exploring the horrors of Sleep Paralysis, Lucid dreaming and Liminal Spaces, all based on my own personal experiences.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -330,7 +465,10 @@
    "image": "https://www.gamerpower.com/offers/1b/69567c4ee0fa3.jpg",
    "price": "$24.99",
    "start": null,
-   "end": null
+   "end": null,
+   "summary": "Établissez votre règne parmi les titans ! GigaBash est un jeu de combat multijoueur en arène avec des héros surdimensionnés inspirés des films de kaijū, des attaques spéciales dévastatrices et des environnements entièrement destructibles.",
+   "summary_lang": "fr",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -340,7 +478,10 @@
    "image": "https://www.gamerpower.com/offers/1b/689aece93310e.jpg",
    "price": "$1.99",
    "start": null,
-   "end": null
+   "end": null,
+   "summary": "Ready to relive Sharknado? Grab Sharknado VR (Rift S, Rift) for free via Meta. Sharknado VR puts you in the middle of the action. Can you survive the flying sharks?",
+   "summary_lang": "en",
+   "mobile": false
   },
   {
    "source": "GamerPower",
@@ -350,7 +491,10 @@
    "image": "https://www.gamerpower.com/offers/1b/63c6f67bb9c8b.jpg",
    "price": "$2.00",
    "start": null,
-   "end": null
+   "end": null,
+   "summary": "Spend Winter break with the popular and unapproachable Prince of the Empire in this cozy and heartwarming Magic Academy visual novel",
+   "summary_lang": "fr",
+   "mobile": false
   }
  ]
 }

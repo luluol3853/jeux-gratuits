@@ -259,82 +259,164 @@ def from_amazon():
 
 
 def from_gog():
-    """Read the giveaway section id from the page and its matching preload state."""
-    page = get_text(GOG_HOME, 18)
-    section = re.search(r'<div[^>]+id="giveaway"[^>]*data-sid="([0-9a-f-]+)"', page, re.I)
+    """Read GOG's current giveaway from server-rendered markup and embedded page state."""
+    page = get_text(GOG_HOME, 25)
+    section = re.search(r'<div\b[^>]*\bid=["\']giveaway["\'][^>]*>', page, re.I)
     if not section:
+        DIAG["GOG"] = {"http": 200, "giveaway": False,
+                       "reason": "La page GOG répond mais ne publie pas de bloc giveaway actif."}
         return []
-    section_id = section[1]
-    block_match = re.search(r'<div[^>]+id="giveaway"[^>]*>.*?</giveaway>', page, re.S | re.I)
-    block = block_match[0] if block_match else ""
-    link = re.search(r'class="giveaway__overlay-link"[^>]+href="([^"]+)', block)
-    endpoint = re.search(r'"sections\.gog/v1/pages/[^"\\]*/sections/'
-                         + re.escape(section_id) + r'[^"\\]*":(\{.*?\})(?=,"sections\.|\},"SectionsPreloadManagerService")',
-                         page, re.S)
+
+    # Extract attributes without depending on their order or Angular's generated attrs.
+    tag = section[0]
+    sid_m = re.search(r'\bdata-sid=["\']([^"\']+)', tag, re.I)
+    section_id = sid_m.group(1) if sid_m else ""
+    block = page[section.start():section.start() + 30000]
+    link_m = re.search(r'<a\b[^>]*class=["\'][^"\']*giveaway__overlay-link[^"\']*["\'][^>]*href=["\']([^"\']+)', block, re.I)
+    if not link_m:
+        link_m = re.search(r'<a\b[^>]*href=["\']([^"\']+)["\'][^>]*class=["\'][^"\']*giveaway__overlay-link', block, re.I)
+
+    # Modern GOG embeds sections.gog/v1/... JSON in gogcom-store-state.
     state = None
-    if endpoint:
+    script = re.search(r'<script\b[^>]*id=["\']gogcom-store-state["\'][^>]*>(.*?)</script\s*>', page, re.I | re.S)
+    if script:
         try:
-            state = json.loads(endpoint[1])
-        except ValueError:
+            state = json.loads(html.unescape(script.group(1)))
+        except (ValueError, TypeError):
             state = None
-    props = ((state or {}).get("body") or {}).get("properties") or {}
+    if state is None:
+        # Fallback for escaped/partial state snippets in older page variants.
+        state_match = re.search(r'<script[^>]*>(.*?)</script\s*>', page, re.I | re.S)
+        if state_match:
+            raw = state_match.group(1)
+            for marker in ("sections.gog/v1/",):
+                if marker in raw:
+                    state = raw
+                    break
+
+    section_data = {}
+    if isinstance(state, dict):
+        for key, value in state.items():
+            if isinstance(key, str) and "sections.gog/" in key and "/sections/" in key and (not section_id or section_id in key):
+                section_data = value.get("body") or {}
+                break
+    elif isinstance(state, str) and section_id:
+        # Handle embedded endpoint object by balancing braces, rather than a greedy regex.
+        marker = re.search(r'"(sections\.gog/[^"\\]*?/sections/' + re.escape(section_id) + r'[^"\\]*)"\s*:\s*', state)
+        if marker:
+            pos = state.find("{", marker.end())
+            depth, quoted, escaped, finish = 0, False, False, None
+            for j in range(pos, len(state)):
+                ch = state[j]
+                if quoted:
+                    if escaped: escaped = False
+                    elif ch == "\\": escaped = True
+                    elif ch == '"': quoted = False
+                elif ch == '"': quoted = True
+                elif ch == "{": depth += 1
+                elif ch == "}":
+                    depth -= 1
+                    if depth == 0:
+                        finish = j + 1; break
+            if finish:
+                try:
+                    section_data = (json.loads(state[pos:finish]).get("body") or {})
+                except ValueError:
+                    pass
+
+    props = section_data.get("properties") or {}
     product = props.get("product") or {}
-    title, slug, end = product.get("title"), product.get("slug"), parse_date(props.get("endDate"))
-    if not title or not slug or not end or not link:
-        raise ValueError("GOG giveaway title, link or end date missing")
-    target = urllib.parse.urljoin("https://www.gog.com", html.unescape(link[1]))
-    image = product.get("coverHorizontal") or ""
+    title = clean(product.get("title") or "")
+    slug = clean(product.get("slug") or "")
+    link = html.unescape(link_m.group(1)) if link_m else ""
+    # Fallbacks if GOG omits section state: use overlay link and human-readable image alt.
+    if not title:
+        alt_m = re.search(r'<img\b[^>]*alt=["\']([^"\']+?)(?:\s+giveaway)?["\']', block, re.I)
+        title = clean(alt_m.group(1)) if alt_m else ""
+    if not link and slug:
+        link = "/en/game/" + urllib.parse.quote(slug)
+    if not title and link:
+        slug_fallback = urllib.parse.urlparse(link).path.rstrip("/").split("/")[-1]
+        title = re.sub(r"[_-]+", " ", slug_fallback).title()
+    if not title or not link:
+        raise ValueError("GOG annonce un bloc giveaway mais sa fiche ou son lien est illisible")
+    target = urllib.parse.urljoin("https://www.gog.com", link)
+
+    image = product.get("coverHorizontal") or product.get("coverVertical") or ""
     if not image:
-        img = re.search(r'<source[^>]+srcset="([^"]+)', block)
-        image = img[1].split(",")[0].split()[0] if img else ""
-    if end <= NOW:
+        sources = re.findall(r'<source\b[^>]*srcset=["\']([^"\']+)', block, re.I)
+        for srcset in sources:
+            candidate = srcset.split(",", 1)[0].strip().split()[0]
+            if candidate.startswith("http"):
+                image = html.unescape(candidate)
+                break
+    end = parse_date(props.get("endDate"))
+    DIAG["GOG"] = {"http": 200, "giveaway": True, "title": title,
+                   "end": end.isoformat() if end else None,
+                   "end_date_available": end is not None}
+    # A missing end date is not a source failure; only suppress a known-expired offer.
+    if end and end <= NOW:
         return []
     return [game("GOG", title, "GOG", target, image, "", None, end)]
 
 
-TRANSLATION_STOP = False
-
-
 def translation(text):
-    """Translate in <=480-byte sentence chunks; stop after any quota response."""
-    global TRANSLATION_STOP
-    if not text or TRANSLATION_STOP:
+    """Translate with retries and independent providers; never cache source text as French."""
+    if not text:
         return ""
     sentences = re.split(r"(?<=[.!?])\s+", text.strip())
     chunks, current = [], ""
     for sentence in sentences:
-        if len(sentence.encode("utf-8")) > 480:
-            return ""
+        # Google accepts longer queries; splitting also keeps MyMemory under quota limits.
+        words = sentence.split()
+        while len(sentence.encode("utf-8")) > 430 and len(words) > 1:
+            part, rest = [], []
+            for word in words:
+                target = part if sum(len(w.encode("utf-8")) + 1 for w in part) < 380 else rest
+                target.append(word)
+            chunks.append(" ".join(part)); sentence = " ".join(rest); words = rest
         candidate = (current + " " + sentence).strip()
-        if len(candidate.encode("utf-8")) > 480:
-            if current:
-                chunks.append(current)
-            current = sentence
+        if current and len(candidate.encode("utf-8")) > 430:
+            chunks.append(current); current = sentence
         else:
             current = candidate
     if current:
         chunks.append(current)
-    translated_chunks = []
+    result = []
     for chunk in chunks:
-        try:
-            url = TRANSLATE + "?" + urllib.parse.urlencode({"q": chunk, "langpair": "en|fr"})
-            result = get_json(url, 5)
-        except Exception as exc:
-            if getattr(exc, "code", None) == 429 or "429" in str(exc).lower():
-                TRANSLATION_STOP = True
+        translated = ""
+        for attempt in range(3):
+            try:
+                url = TRANSLATE + "?" + urllib.parse.urlencode({"q": chunk, "langpair": "en|fr"})
+                data = get_json(url, 12)
+                status = data.get("responseStatus")
+                candidate = clean((data.get("responseData") or {}).get("translatedText", ""))
+                if status == 200 and candidate and "MYMEMORY WARNING" not in candidate.upper() and "QUERY LENGTH LIMIT" not in candidate.upper() and candidate.lower() != chunk.lower():
+                    translated = candidate
+                    break
+                if status != 429 and not data.get("quotaFinished"):
+                    break
+            except Exception as exc:
+                if getattr(exc, "code", None) not in (429, 500, 502, 503, 504) and not isinstance(exc, TimeoutError):
+                    break
+            time.sleep(1.0 * (attempt + 1))
+        if not translated:
+            # Public Google Translate endpoint is an independent fallback to MyMemory.
+            for attempt in range(2):
+                try:
+                    data = get_json("https://translate.googleapis.com/translate_a/single?" +
+                        urllib.parse.urlencode({"client": "gtx", "sl": "en", "tl": "fr", "dt": "t", "q": chunk}), 15)
+                    translated = clean("".join(part[0] for part in data[0] if part and part[0]))
+                    if translated and translated.lower() != chunk.lower():
+                        break
+                    translated = ""
+                except Exception:
+                    translated = ""
+                time.sleep(attempt + 1)
+        if not translated:
             return ""
-        translated = clean((result.get("responseData") or {}).get("translatedText", ""))
-        status = result.get("responseStatus")
-        if status == 429 or (isinstance(status, int) and status >= 400):
-            TRANSLATION_STOP = True
-            return ""
-        if "MYMEMORY WARNING" in translated.upper():
-            TRANSLATION_STOP = True
-            return ""
-        if not translated or translated.lower() == chunk.lower() or "QUERY LENGTH LIMIT" in translated.upper():
-            return ""
-        translated_chunks.append(translated)
-    return " ".join(translated_chunks)
+        result.append(translated)
+    return " ".join(result).strip()
 
 
 def steam_summary(g):
@@ -355,53 +437,55 @@ def steam_summary(g):
 
 
 def add_summaries(games, old, cache):
-    used = set()
+    """The UI only receives French summaries. Failed lookups remain retryable."""
+    old_by_key = {(norm(g.get("title", "")), g.get("store"), bool(g.get("mobile"))): g for g in old}
+    saved = {}
     for g in games:
         src = g.get("summary", "")
         if src and g.get("summary_lang") == "fr":
-            continue
-        steam_text = ""
-        steam_key = "steam|" + g["title"]
-        # Check Steam first for a French version, caching even a normal not-found result.
-        try:
-            if steam_key in cache:
-                steam_text = cache[steam_key]
-                used.add(steam_key)
-            else:
-                steam_text = steam_summary(g)
-                cache[steam_key] = steam_text
-                used.add(steam_key)
-            if steam_text and language(steam_text) == "fr":
-                g["summary"], g["summary_lang"] = steam_text, "fr"
-                g.pop("summary_auto", None)
-                continue
-        except Exception as e:
-            print(f"Résumé Steam de {g['title']} : {type(e).__name__}: {e}")
-        translation_source = src or steam_text
-        if not translation_source:
-            g["summary"] = ""
-            g["summary_lang"] = ""
-            continue
-        if translation_source in cache:
-            used.add(translation_source)
-            translated = cache[translation_source]
-        else:
-            try:
-                translated = translation(translation_source)
-                if translated:
-                    cache[translation_source] = translated
-                    used.add(translation_source)
-            except Exception as e:
-                print(f"Traduction de {g['title']} : {type(e).__name__}: {e}")
-                translated = ""
-        if translated:
-            g["summary"], g["summary_lang"], g["summary_auto"] = translated, "fr", True
-        else:
-            g["summary"], g["summary_lang"] = translation_source, "en"
+            g["summary_lang"] = "fr"
             g.pop("summary_auto", None)
-    for key in list(cache):
-        if key not in used:
-            del cache[key]
+            continue
+        steam_key = "steam|" + g["title"]
+        steam_text = cache.get(steam_key, "")
+        if not steam_text:
+            try:
+                steam_text = steam_summary(g)
+            except Exception as exc:
+                print(f"Résumé Steam de {g['title']} : {type(exc).__name__}: {exc}")
+        if steam_text and language(steam_text) == "fr":
+            saved[steam_key] = steam_text
+            g["summary"], g["summary_lang"] = steam_text, "fr"
+            g.pop("summary_auto", None)
+            continue
+        source = src or steam_text
+        if not source:
+            previous = old_by_key.get((norm(g.get("title", "")), g.get("store"), bool(g.get("mobile"))), {})
+            prior = previous.get("summary", "")
+            if prior and previous.get("summary_lang") == "fr":
+                g["summary"], g["summary_lang"] = prior, "fr"
+            else:
+                g["summary"], g["summary_lang"] = "", ""
+            continue
+        cache_key = "fr-v2|" + __import__("hashlib").sha256(source.encode("utf-8")).hexdigest()
+        translated = cache.get(cache_key, "")
+        if not translated and source in cache and isinstance(cache[source], str) and language(cache[source]) == "fr":
+            translated = cache[source]
+        if not translated or language(translated) != "fr":
+            try:
+                translated = translation(source)
+            except Exception as exc:
+                print(f"Traduction de {g['title']} : {type(exc).__name__}: {exc}")
+                translated = ""
+        if translated and language(translated) == "fr":
+            g["summary"], g["summary_lang"], g["summary_auto"] = translated, "fr", True
+            saved[cache_key] = translated
+        else:
+            # Do not leak English or preserve a failed/negative cache entry.
+            g["summary"], g["summary_lang"] = "", ""
+            g.pop("summary_auto", None)
+    cache.clear()
+    cache.update(saved)
 
 
 def main():

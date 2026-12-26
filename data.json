@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T09:51:00.696220+00:00",
+ "updated": "2026-12-26T09:54:48.507089+00:00",
  "errors": [],
  "counts": {
-  "Epic": 0,
+  "Epic": 2,
   "Steam": 0,
   "GamerPower": 35
  },
@@ -37,10 +37,39 @@
   ],
   "Steam": {
    "html": 2556,
-   "rows": 1
+   "rows": 1,
+   "ignored": [
+    "<a href=\"https://store.steampowered.com/app/24010/Train_Simulator_Classic/?snr=1_7_7_2300_150_1\"\n\t\t\t data-ds-appid=\"24010\" data-ds-itemkey=\"App_24010\" data-ds-tagids=\"[599,1616,4182,1644,4175,1654,597]\" data-ds-crtrids=\"[32976291,44272646]\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:24010,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" class=\"search_result_row ds_collapse_flag \"\n\t\t   data-search-page=\"1\" data-gpnav=\"item\"\n\t\t   data-ds-steam-deck-compat-handled=\"true\">\n            <div class=\"search_capsule\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/8f8ee9925d0a635d72961567338768ab41aa0896/capsule_231x87.jpg?t=1797530043\" ></div>\n            <div class=\"responsive_search_name_combined\">\n                <div class=\"search_name ellipsis\">\n                    <span class=\"title\">Train Simulator Classic</span>\n                </div>\n\t\t\t\t<div class=\"search_platforms\">\n\t\t\t\t\t<span class=\"platform_img win\"></span>\t\t\t\t</div>\n                <div class=\"search_released responsive_secondrow\">\n                    17 sept. 2015                </div>\n                <div class=\"search_reviewscore responsive_secondrow\">\n                                            <span class=\"search_review_summary positive\" data-tooltip-html=\"plutôt positives&lt;br&gt;72 % des 921 évaluations des utilisateurs et utilisatrices pour ce jeu sont positives.&lt;br&gt;&lt;br&gt;Le score d'évaluation de ce produit est calculé à partir des évaluations rédigées dans votre langue, en fonction de vos préférences.\"></span>\n                                    </div>\n\n\n                <div class=\"search_price_discount_combined responsive_secondrow\" data-price-final=\"599\">\n                    <div class=\"search_discount_and_price responsive_secondrow\">\n                        <div class=\"discount_block search_discount_block\" data-price-final=\"599\" data-bundlediscount=\"0\" data-discount=\"80\"><div class=\"discount_pct\" aria-hidden=\"true\" data-tooltip-text=\"Remise à durée limitée par rapport au prix normal\">-80%</div><div class=\"discount_prices\" aria-hidden=\"true\"><div class=\"discount_original_price\">29,99€</div><div class=\"discount_final_price\">5,99€</div></div><span class=\"discount_aria_label\">80 % de réduction. Prix habituel : 29,99€. Après remise : 5,99€</span></div>                    </div>\n                </div>\n            </div>\n\n        </a>"
+   ]
   }
  },
  "games": [
+  {
+   "source": "Epic",
+   "title": "DEATHLOOP",
+   "store": "Epic",
+   "url": "https://store.epicgames.com/fr/p/deathloop",
+   "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
+   "price": "$59.99",
+   "start": "2026-12-25T16:00:00+00:00",
+   "end": "2026-12-26T16:00:00+00:00",
+   "summary": "DEATHLOOP est un FPS next-gen d'Arkane Lyon, le studio acclamé à l'origine de Dishonored. Dans DEATHLOOP, deux assassins rivaux sont piégés dans une mystérieuse boucle temporelle sur l'île de Blackreef, condamnés à répéter la même journée pour l'éternité.",
+   "summary_lang": "fr",
+   "mobile": false
+  },
+  {
+   "source": "Epic",
+   "title": "Mystery Game 11 - Holiday Sale 2026",
+   "store": "Epic",
+   "url": "https://store.epicgames.com/fr/free-games",
+   "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "price": "",
+   "start": "2026-12-26T16:00:00+00:00",
+   "end": "2026-12-27T16:00:00+00:00",
+   "summary": "Mystery Game 11 - Holiday Sale 2026",
+   "summary_lang": "en",
+   "mobile": false
+  },
   {
    "source": "GamerPower",
    "title": "Together After Dark",
@@ -64,20 +93,7 @@
    "start": null,
    "end": "2026-12-29T23:59:00+00:00",
    "summary": "A first-person folk horror story about a scammer exorcist priest trapped in a cursed 19th-century village. Investigate the seven deadly sins by day and survive the forest spirits that hunt you at night.",
-   "summary_lang": "fr",
-   "mobile": false
-  },
-  {
-   "source": "GamerPower",
-   "title": "DEATHLOOP",
-   "store": "Epic",
-   "url": "https://www.gamerpower.com/open/deathloop-epic-games-giveaway",
-   "image": "https://www.gamerpower.com/offers/1b/6841b32328955.jpg",
-   "price": "$59.99",
-   "start": null,
-   "end": "2026-12-26T23:59:00+00:00",
-   "summary": "DEATHLOOP est un FPS next-gen d'Arkane Lyon, le studio acclamé à l'origine de Dishonored. Dans DEATHLOOP, deux assassins rivaux sont piégés dans une mystérieuse boucle temporelle sur l'île de Blackreef, condamnés à répéter la même journée pour l'éternité.",
-   "summary_lang": "fr",
+   "summary_lang": "en",
    "mobile": false
   },
   {
@@ -103,7 +119,7 @@
    "start": null,
    "end": "2027-01-01T23:59:00+00:00",
    "summary": "A serial killer nicknamed \"The Hotdog Killer\" is suffocating victims on the streets. Recruited by an FBI agent, you must run your late-night hotdog cart and closely observe suspicious customer behavior to identify the murderer before he strikes again.",
-   "summary_lang": "fr",
+   "summary_lang": "en",
    "mobile": false
   },
   {
@@ -116,7 +132,7 @@
    "start": null,
    "end": "2027-01-05T23:59:00+00:00",
    "summary": "Labyrinthine Dreams is a short puzzle game about overcoming the scars of the past and following the right path, even in the face of overwhelming challenges.",
-   "summary_lang": "fr",
+   "summary_lang": "en",
    "mobile": false
   },
   {
@@ -129,7 +145,7 @@
    "start": null,
    "end": "2027-01-05T23:59:00+00:00",
    "summary": "What happened to Squad 7 is a military visual novel where you will decide the outcome of the world, what members of the cast live and die, and Orion, the Frontman of Squad 7 which you play as. Will you follow orders? Or will you dig deeper beyond what you're given clearance?",
-   "summary_lang": "fr",
+   "summary_lang": "en",
    "mobile": false
   },
   {
@@ -142,7 +158,7 @@
    "start": null,
    "end": null,
    "summary": "Exit Limbo : Opening is the first chapter of a neo-retro side-scrolling beat ’em up with adventure elements, elaborated fighting mechanics, memorable enemies and a truly unique setting and visual art style",
-   "summary_lang": "fr",
+   "summary_lang": "en",
    "mobile": false
   },
   {
@@ -155,7 +171,7 @@
    "start": null,
    "end": "2026-12-31T23:59:00+00:00",
    "summary": "Calico is a day-in-the-life community sim game where you are given an important and adorable task: rebuild the town’s cat café and fill it with cute and cuddly creatures! Build up your café by filling it with cute furniture, fun decorations, yummy pastries, and get it bustling with animals again!",
-   "summary_lang": "fr",
+   "summary_lang": "en",
    "mobile": true
   },
   {
@@ -194,7 +210,7 @@
    "start": null,
    "end": "2027-01-01T23:59:00+00:00",
    "summary": "Welcome to Liminal Lane. A short, single player, first person, atmospheric walking simulator. A nostalgic, surreal experience exploring Liminal Spaces. Uncover the secrets of Liminal Lane and escape the Lucid Dreams and Haunting Nightmares.",
-   "summary_lang": "fr",
+   "summary_lang": "en",
    "mobile": false
   },
   {
@@ -207,7 +223,7 @@
    "start": null,
    "end": "2027-01-05T23:59:00+00:00",
    "summary": "Easy as Pi is a challenging speed-running game where you only have 3.14 seconds to beat each level! Traverse through different areas and collect P.I.E.S. all while zooming around at the speed of Pi!",
-   "summary_lang": "fr",
+   "summary_lang": "en",
    "mobile": false
   },
   {
@@ -220,7 +236,7 @@
    "start": null,
    "end": "2027-01-05T23:59:59+00:00",
    "summary": "Assassin at Crimson Keep is a short, point and click visual novel set in a dark, quasi-fantasy world. After a botched assassination attempt, you pursue the King into his lair known as the Crimson Keep. Your small choices can have great consequences, either for good or for evil.",
-   "summary_lang": "fr",
+   "summary_lang": "en",
    "mobile": false
   },
   {
@@ -233,7 +249,7 @@
    "start": null,
    "end": "2027-01-01T23:59:00+00:00",
    "summary": "Take a break from life and enjoy a Liminal Space Holiday. A Relaxing Liminal Space Adventure full of Beautiful Atmospheric Nostalgic Locations and Artwork.",
-   "summary_lang": "fr",
+   "summary_lang": "en",
    "mobile": false
   },
   {
@@ -246,7 +262,7 @@
    "start": null,
    "end": "2026-12-31T23:59:59+00:00",
    "summary": "\"Madness Inside\"\" immerses you in the dark depths of an abandoned psychiatric hospital, where horrifying experiments were once conducted. Police Lieutenant Vic Voight, in pursuit of a dangerous criminal, unexpectedly finds himself trapped in this nightmarish place.",
-   "summary_lang": "fr",
+   "summary_lang": "en",
    "mobile": false
   },
   {
@@ -259,7 +275,7 @@
    "start": null,
    "end": "2027-01-01T23:59:00+00:00",
    "summary": "Welcome to The Lost Painter, A single player, first person, atmospheric walking simulator exploring liminal spaces. Enter your Paintings and explore a world full of mystery and Horror. Storm the beaches of Normandy, Get lost in the Backroooms and Survive the Devils Labyrinth.",
-   "summary_lang": "fr",
+   "summary_lang": "en",
    "mobile": false
   },
   {
@@ -272,7 +288,7 @@
    "start": null,
    "end": "2027-01-05T23:59:00+00:00",
    "summary": "An echidna wakes up one day to find its cozy burrow turned into a giant maze by an evil mole gang! Solve puzzles to progress through the burrow, defeat the mole gang, and escape to freedom in this Sokoban-inspired puzzler.",
-   "summary_lang": "fr",
+   "summary_lang": "en",
    "mobile": false
   },
   {
@@ -298,7 +314,7 @@
    "start": null,
    "end": "2026-12-31T23:59:00+00:00",
    "summary": "A simple, yet challenging, 2D platforming game based in a world of exploration and hope.",
-   "summary_lang": "fr",
+   "summary_lang": "en",
    "mobile": false
   },
   {
@@ -454,7 +470,7 @@
    "start": null,
    "end": "2027-01-01T23:59:00+00:00",
    "summary": "Ever wondered what it is like to experience Sleep Paralysis? A Single player Phycological Horror Walking Simulator exploring the horrors of Sleep Paralysis, Lucid dreaming and Liminal Spaces, all based on my own personal experiences.",
-   "summary_lang": "fr",
+   "summary_lang": "en",
    "mobile": false
   },
   {
@@ -493,7 +509,7 @@
    "start": null,
    "end": null,
    "summary": "Spend Winter break with the popular and unapproachable Prince of the Empire in this cozy and heartwarming Magic Academy visual novel",
-   "summary_lang": "fr",
+   "summary_lang": "en",
    "mobile": false
   }
  ]

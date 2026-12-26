@@ -27,6 +27,7 @@ input{width:22px;height:22px;flex:none}
 #status{color:#a9b0c3;font-size:14px;margin:12px 0}
 #status div{margin:2px 0}
 #status .warn{color:#ffa64d}
+#refresh:disabled{opacity:.58;filter:saturate(.55);cursor:wait;box-shadow:inset 0 0 0 2px #65708a}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
 .card{background:#1a1d28;border-radius:14px;overflow:hidden}
 .card.done{opacity:.5}
@@ -81,7 +82,7 @@ const write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 const FIELDS=['store','sort','min','device','hide','noend','unknown'];
 const done=new Set(read('done',[]));
 const filters={store:'',sort:'value',min:'0',device:'',hide:false,noend:false,unknown:false,...read('filters',{})};
-let data=null,baseline=null,newVisit=true,hiddenAt=0;
+let data=null,baseline=null,newVisit=true,hiddenAt=0,loading=false,checkMessage="",checkWarning="";
 const key=g=>g.store+'|'+g.title+'|'+(g.mobile?'mobile':'');
 const soon=g=>!!g.start&&new Date(g.start)>Date.now();
 const seenKey=g=>key(g)+(soon(g)?'|bientot':'');
@@ -123,6 +124,8 @@ function showStatus(){
   }
   if(data.errors?.length)lines.push(['Sources en panne : '+data.errors.join(', '),1]);
   if(data.updated&&Date.now()-new Date(data.updated)>864e5)lines.push(['Aucune mise à jour depuis plus de 24 h',1]);
+  if(checkMessage)lines.push([checkMessage]);
+  if(checkWarning)lines.push([checkWarning,1]);
   $('status').replaceChildren(...lines.map(([t,w])=>el('div',w?'warn':'',t)));
 }
 function render(){
@@ -156,14 +159,47 @@ function markSeen(){
   if(!data.updated)return;
   write('seen',[...new Set([...(seen||[]),...data.games.map(seenKey)])].slice(-1500));
 }
+function checkTime(){return new Date().toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});}
 async function load(){
-  $('refresh').disabled=true;
+  if(loading)return;
+  loading=true;
+  const button=$('refresh'),started=performance.now(),previous=data?.updated||null;
+  button.disabled=true;button.textContent='Actualisation…';
+  checkMessage='';checkWarning='';
+  let received=null;
   try{
     for(const u of [RAW,'data.json']){
-      try{const r=await fetch(u+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)continue;data=await r.json();markSeen();render();return}catch{}
+      const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),8000);
+      try{
+        const r=await fetch(u+'?t='+Date.now(),{cache:'no-store',signal:controller.signal});
+        if(!r.ok)throw new Error('HTTP '+r.status);
+        const candidate=await r.json();
+        if(!candidate||!Array.isArray(candidate.games))throw new Error('Données invalides');
+        received=candidate;break;
+      }catch{ }
+      finally{clearTimeout(timeout)}
     }
-    $('status').textContent='Chargement impossible. Vérifiez votre connexion puis appuyez sur Actualiser.';
-  }finally{$('refresh').disabled=false}
+    if(received){
+      const before=previous?Date.parse(previous):NaN,after=received.updated?Date.parse(received.updated):NaN;
+      if(data&&previous&&(!Number.isFinite(before)||!Number.isFinite(after)||after<before)){
+        checkMessage='Vérifié à '+checkTime()+' : pas de nouvelle collecte';
+      }else{
+        data=received;markSeen();render();
+        checkMessage=previous
+          ? 'Vérifié à '+checkTime()+(Number.isFinite(after)&&after>before?' : nouvelles données':' : pas de nouvelle collecte')
+          : 'Vérifié à '+checkTime();
+      }
+      checkWarning='';
+    }else{
+      checkWarning='Actualisation impossible : aucune source n’a répondu. Les jeux affichés sont conservés ; vérifiez votre connexion.';
+    }
+    if(data)render();
+    else $('status').replaceChildren(el('div','warn',checkWarning));
+  }finally{
+    const remaining=400-(performance.now()-started);
+    if(remaining>0)await new Promise(resolve=>setTimeout(resolve,remaining));
+    button.textContent='Actualiser';button.disabled=false;loading=false;
+  }
 }
 $('refresh').onclick=load;
 for(const id of FIELDS){

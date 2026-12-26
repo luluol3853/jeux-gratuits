@@ -3,6 +3,8 @@ import html
 import json
 import re
 import time
+import urllib.parse
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import quote
@@ -16,8 +18,12 @@ EPIC = ("https://store-site-backend-static.ak.epicgames.com/"
 STEAM = ("https://store.steampowered.com/search/results/?query=&start=0&count=100"
          "&maxprice=free&specials=1&category1=998&infinite=1&cc=fr&l=french")
 GAMERPOWER = "https://www.gamerpower.com/api/giveaways?type=game"
+AMAZON_FEED = "https://feed.eikowagenknecht.com/lootscraper"
+GOG_HOME = "https://www.gog.com/en/"
+TRANSLATE = "https://api.mymemory.translated.net/get"
 STORES = [("epic", "Epic"), ("gog", "GOG"), ("amazon", "Amazon"),
-          ("prime gaming", "Amazon"), ("itch", "itch.io"), ("ubisoft", "Ubisoft"),
+          ("prime gaming", "Amazon"), ("itch.io", "itch.io"),
+          ("indiegala", "IndieGala"), ("stove", "Stove"), ("ubisoft", "Ubisoft"),
           ("origin", "EA"), ("steam", "Steam"), ("xbox", "Xbox"),
           ("playstation", "PlayStation"), ("switch", "Switch"),
           ("android", "Android"), ("ios", "iOS")]
@@ -26,6 +32,12 @@ FR_WORDS = set("le la les un une des du de et est dans vous votre vos pour sur a
 EN_WORDS = set("the an and of is are you your to with in for on that this it its "
                "where by from as".split())
 DIAG = {}
+
+
+def get_text(url, timeout=12, accept="text/html,application/xml"):
+    req = Request(url, headers={"User-Agent": UA, "Accept": accept})
+    with urlopen(req, timeout=timeout) as r:
+        return r.read().decode("utf-8", "replace")
 
 
 def get_json(url, timeout=30):
@@ -68,7 +80,7 @@ def game(source, title, store, url, image, price, start=None, end=None,
             "start": start.isoformat() if start else None,
             "end": end.isoformat() if end else None,
             "summary": summary, "summary_lang": language(summary) if summary else "",
-            "mobile": mobile}
+            "mobile": mobile, "prime": False}
 
 
 def from_epic():
@@ -145,6 +157,51 @@ def from_steam():
     return out
 
 
+def _store_hint(text):
+    """Match store names as words, in the canonical STORES order."""
+    text = (text or "").lower()
+    return next((name for key, name in STORES
+                 if re.search(r"(?<![\w])" + re.escape(key) + r"(?![\w])", text)), None)
+
+
+def _store_hostname(url):
+    host = (urllib.parse.urlparse(url or "").hostname or "").lower().rstrip(".")
+    if not host:
+        return None
+    aliases = {
+        "epic": ("epicgames.com",), "gog": ("gog.com",),
+        "amazon": ("amazon.com", "amazon.co.uk", "gaming.amazon.com"),
+        "itch.io": ("itch.io",), "indiegala": ("indiegala.com",),
+        "stove": ("onstove.com", "stove.com"), "ubisoft": ("ubisoft.com",),
+        "origin": ("ea.com", "origin.com"), "steam": ("steampowered.com",),
+        "xbox": ("xbox.com",), "playstation": ("playstation.com",),
+        "switch": ("nintendo.com",), "android": ("play.google.com",),
+        "ios": ("apps.apple.com", "apple.com"),
+    }
+    return next((name for key, name in STORES
+                 if any(host == domain or host.endswith("." + domain)
+                        for domain in aliases.get(key, ()))), None)
+
+
+def _store_description(text):
+    names = {
+        "epic": r"Epic(?:\s+Games)?\s+Store", "gog": r"GOG(?:\.com)?",
+        "amazon": r"Amazon", "prime gaming": r"Prime\s+Gaming",
+        "itch.io": r"itch\.io", "indiegala": r"IndieGala",
+        "stove": r"Stove", "ubisoft": r"Ubisoft(?:\s+Connect)?",
+        "origin": r"EA(?:\s+app)?|Origin", "steam": r"Steam",
+        "xbox": r"Xbox", "playstation": r"PlayStation",
+        "switch": r"Nintendo\s+Switch|Switch", "android": r"Android",
+        "ios": r"iOS",
+    }
+    text = text or ""
+    for key, store in STORES:
+        label = names.get(key)
+        if label and re.search(r"\b(?:on|via|from|through)\s+(?:the\s+)?(?:" + label + r")\b", text, re.I):
+            return store
+    return None
+
+
 def from_gamerpower():
     out = []
     data = get_json(GAMERPOWER)
@@ -153,22 +210,131 @@ def from_gamerpower():
         if g.get("status", "Active") != "Active" or (end and end <= NOW):
             continue
         raw = html.unescape(g["title"])
-        hints = " ".join(re.findall(r"\(([^)]*)\)", raw)).lower()
-        platforms = (g.get("platforms") or "").lower()
-        store = next((name for text in (hints, platforms)
-                      for key, name in STORES if key in text), "Autre")
+        title_hints = " ".join(re.findall(r"\(([^)]*)\)", raw))
+        platforms = g.get("platforms") or ""
+        url = g.get("open_giveaway_url") or g.get("gamerpower_url") or ""
+        store = (_store_hint(title_hints) or _store_hint(platforms)
+                 or _store_hostname(url)
+                 or _store_description(g.get("description")) or "Autre")
         title = re.sub(r"\s*\([^)]*\)|\s+(key\s+)?giveaway\s*$", "", raw,
                        flags=re.I).strip()
-        url = g.get("open_giveaway_url") or g.get("gamerpower_url") or ""
-        mobile = ("mobile" in hints or "-mobile-" in url
-                  or (bool(re.search(r"\b(android|ios)\b", platforms))
-                      and not re.search(r"\bpc\b", platforms)))
+        mobile = ("mobile" in title_hints.lower() or "-mobile-" in url
+                  or (bool(re.search(r"\b(android|ios)\b", platforms, re.I))
+                      and not re.search(r"\bpc\b", platforms, re.I)))
         worth = g.get("worth") or ""
         price = "" if worth in ("N/A", "$0.00") else worth
         out.append(game("GamerPower", title, store, url,
                         g.get("image") or g.get("thumbnail") or "", price, None, end,
                         clean(g.get("description")), mobile))
     return out
+
+
+def from_amazon():
+    """Atom feed by LootScraper; dates and description are in XHTML content."""
+    root = ET.fromstring(get_text(AMAZON_FEED, 12, "application/atom+xml,application/xml"))
+    ns = {"a": "http://www.w3.org/2005/Atom"}
+    out = []
+    for entry in root.findall("a:entry", ns):
+        if not any(c.get("term") == "source:AMAZON" for c in entry.findall("a:category", ns)):
+            continue
+        raw_title = entry.findtext("a:title", default="", namespaces=ns)
+        title = re.sub(r"^Amazon Prime \(.*?\) - ", "", raw_title).strip()
+        content = entry.find("a:content", ns)
+        body = ET.tostring(content, encoding="unicode") if content is not None else ""
+        plain = " ".join(content.itertext()) if content is not None else ""
+        end_match = re.search(r"Offer valid to:\s*([0-9-]+\s+[0-9:]+)", plain)
+        if not end_match:
+            continue
+        end = parse_date(end_match[1].replace(" ", "T") + ":00+00:00")
+        if not end or end <= NOW:
+            continue
+        link = next((x.get("href", "") for x in entry.findall("a:link", ns)), "")
+        image = re.search(r'<[^>]*img[^>]*src="([^"]+)', body)
+        desc = re.search(r"Description:</b>\s*([^<]+)", body)
+        summary = clean(desc[1]) if desc else ""
+        g = game("Amazon", title, "Amazon", link, image[1] if image else "", "", None, end, summary)
+        g["prime"] = True
+        out.append(g)
+    return out
+
+
+def from_gog():
+    """Read the giveaway section id from the page and its matching preload state."""
+    page = get_text(GOG_HOME, 18)
+    section = re.search(r'<div[^>]+id="giveaway"[^>]*data-sid="([0-9a-f-]+)"', page, re.I)
+    if not section:
+        return []
+    section_id = section[1]
+    block_match = re.search(r'<div[^>]+id="giveaway"[^>]*>.*?</giveaway>', page, re.S | re.I)
+    block = block_match[0] if block_match else ""
+    link = re.search(r'class="giveaway__overlay-link"[^>]+href="([^"]+)', block)
+    endpoint = re.search(r'"sections\.gog/v1/pages/[^"\\]*/sections/'
+                         + re.escape(section_id) + r'[^"\\]*":(\{.*?\})(?=,"sections\.|\},"SectionsPreloadManagerService")',
+                         page, re.S)
+    state = None
+    if endpoint:
+        try:
+            state = json.loads(endpoint[1])
+        except ValueError:
+            state = None
+    props = ((state or {}).get("body") or {}).get("properties") or {}
+    product = props.get("product") or {}
+    title, slug, end = product.get("title"), product.get("slug"), parse_date(props.get("endDate"))
+    if not title or not slug or not end or not link:
+        raise ValueError("GOG giveaway title, link or end date missing")
+    target = urllib.parse.urljoin("https://www.gog.com", html.unescape(link[1]))
+    image = product.get("coverHorizontal") or ""
+    if not image:
+        img = re.search(r'<source[^>]+srcset="([^"]+)', block)
+        image = img[1].split(",")[0].split()[0] if img else ""
+    if end <= NOW:
+        return []
+    return [game("GOG", title, "GOG", target, image, "", None, end)]
+
+
+TRANSLATION_STOP = False
+
+
+def translation(text):
+    """Translate in <=480-byte sentence chunks; stop after any quota response."""
+    global TRANSLATION_STOP
+    if not text or TRANSLATION_STOP:
+        return ""
+    sentences = re.split(r"(?<=[.!?])\s+", text.strip())
+    chunks, current = [], ""
+    for sentence in sentences:
+        if len(sentence.encode("utf-8")) > 480:
+            return ""
+        candidate = (current + " " + sentence).strip()
+        if len(candidate.encode("utf-8")) > 480:
+            if current:
+                chunks.append(current)
+            current = sentence
+        else:
+            current = candidate
+    if current:
+        chunks.append(current)
+    translated_chunks = []
+    for chunk in chunks:
+        try:
+            url = TRANSLATE + "?" + urllib.parse.urlencode({"q": chunk, "langpair": "en|fr"})
+            result = get_json(url, 5)
+        except Exception as exc:
+            if getattr(exc, "code", None) == 429 or "429" in str(exc).lower():
+                TRANSLATION_STOP = True
+            return ""
+        translated = clean((result.get("responseData") or {}).get("translatedText", ""))
+        status = result.get("responseStatus")
+        if status == 429 or (isinstance(status, int) and status >= 400):
+            TRANSLATION_STOP = True
+            return ""
+        if "MYMEMORY WARNING" in translated.upper():
+            TRANSLATION_STOP = True
+            return ""
+        if not translated or translated.lower() == chunk.lower() or "QUERY LENGTH LIMIT" in translated.upper():
+            return ""
+        translated_chunks.append(translated)
+    return " ".join(translated_chunks)
 
 
 def steam_summary(g):
@@ -188,33 +354,67 @@ def steam_summary(g):
     return clean(data.get("short_description"))
 
 
-def add_summaries(games, old):
-    known = {norm(g["title"]): g["summary"] for g in old
-             if g.get("summary") and language(g["summary"]) == "fr"}
-    failures = 0
+def add_summaries(games, old, cache):
+    used = set()
     for g in games:
-        if g.get("summary") and g.get("summary_lang") == "fr":
+        src = g.get("summary", "")
+        if src and g.get("summary_lang") == "fr":
             continue
-        text = known.get(norm(g["title"]), "")
-        if not text and failures < 3:
+        steam_text = ""
+        steam_key = "steam|" + g["title"]
+        # Check Steam first for a French version, caching even a normal not-found result.
+        try:
+            if steam_key in cache:
+                steam_text = cache[steam_key]
+                used.add(steam_key)
+            else:
+                steam_text = steam_summary(g)
+                cache[steam_key] = steam_text
+                used.add(steam_key)
+            if steam_text and language(steam_text) == "fr":
+                g["summary"], g["summary_lang"] = steam_text, "fr"
+                g.pop("summary_auto", None)
+                continue
+        except Exception as e:
+            print(f"Résumé Steam de {g['title']} : {type(e).__name__}: {e}")
+        translation_source = src or steam_text
+        if not translation_source:
+            g["summary"] = ""
+            g["summary_lang"] = ""
+            continue
+        if translation_source in cache:
+            used.add(translation_source)
+            translated = cache[translation_source]
+        else:
             try:
-                text = steam_summary(g)
-                failures = 0
-            except Exception as e:  # un résumé manquant n'est pas bloquant
-                print(f"Résumé de {g['title']} : {type(e).__name__}: {e}")
-                failures += 1
-            time.sleep(0.5)
-        if text:
-            g["summary"], g["summary_lang"] = text, language(text)
+                translated = translation(translation_source)
+                if translated:
+                    cache[translation_source] = translated
+                    used.add(translation_source)
+            except Exception as e:
+                print(f"Traduction de {g['title']} : {type(e).__name__}: {e}")
+                translated = ""
+        if translated:
+            g["summary"], g["summary_lang"], g["summary_auto"] = translated, "fr", True
+        else:
+            g["summary"], g["summary_lang"] = translation_source, "en"
+            g.pop("summary_auto", None)
+    for key in list(cache):
+        if key not in used:
+            del cache[key]
 
 
 def main():
     try:
-        old = json.loads(OUT.read_text(encoding="utf-8"))["games"]
+        previous = json.loads(OUT.read_text(encoding="utf-8"))
+        old = previous["games"]
+        cache = previous.get("translations", {})
     except (OSError, ValueError, KeyError):
         old = []
+        cache = {}
     collected, errors, counts = [], [], {}
     for name, fetch in (("Epic", from_epic), ("Steam", from_steam),
+                        ("Amazon", from_amazon), ("GOG", from_gog),
                         ("GamerPower", from_gamerpower)):
         try:
             found = fetch()
@@ -234,17 +434,19 @@ def main():
             kept = games[key]
             for field in ("end", "price", "image"):
                 kept[field] = kept[field] or g[field]
+            if g.get("prime"):
+                kept["prime"] = True
             if not kept.get("summary"):
                 kept["summary"] = g.get("summary", "")
                 kept["summary_lang"] = g.get("summary_lang", "")
         else:
             games[key] = g
     games = list(games.values())
-    add_summaries(games, old)
+    add_summaries(games, old, cache)
     OUT.write_text(json.dumps({"updated": NOW.isoformat(), "errors": errors,
-                               "counts": counts, "diag": DIAG, "games": games},
+                               "counts": counts, "diag": DIAG, "translations": cache, "games": games},
                               ensure_ascii=False, indent=1), encoding="utf-8")
-    if len(errors) == 3:
+    if len(errors) == 5:
         raise SystemExit("Toutes les sources ont échoué")
 
 

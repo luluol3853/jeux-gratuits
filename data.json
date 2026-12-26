@@ -1,12 +1,11 @@
 {
- "updated": "2026-12-26T15:52:53.863130+00:00",
- "errors": [
-  "GOG"
- ],
+ "updated": "2026-12-26T16:05:46.035625+00:00",
+ "errors": [],
  "counts": {
-  "Epic": 3,
+  "Epic": 2,
   "Steam": 0,
   "Amazon": 7,
+  "GOG": 1,
   "GamerPower": 35
  },
  "diag": {
@@ -20,19 +19,6 @@
      [
       "2026-12-27T16:00:00.000Z",
       "2026-12-28T16:00:00.000Z",
-      0
-     ]
-    ]
-   },
-   {
-    "title": "DEATHLOOP",
-    "type": "OTHERS",
-    "original": 0,
-    "discount": 0,
-    "offers": [
-     [
-      "2026-12-25T16:00:00.000Z",
-      "2026-12-26T16:00:00.000Z",
       0
      ]
     ]
@@ -58,53 +44,59 @@
     "<a href=\"https://store.steampowered.com/app/24010/Train_Simulator_Classic/?snr=1_7_7_2300_150_1\"\n\t\t\t data-ds-appid=\"24010\" data-ds-itemkey=\"App_24010\" data-ds-tagids=\"[599,1616,4182,1644,4175,1654,597]\" data-ds-crtrids=\"[32976291,44272646]\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:24010,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" class=\"search_result_row ds_collapse_flag \"\n\t\t   data-search-page=\"1\" data-gpnav=\"item\"\n\t\t   data-ds-steam-deck-compat-handled=\"true\">\n            <div class=\"search_capsule\"><img src=\"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/24010/8f8ee9925d0a635d72961567338768ab41aa0896/capsule_231x87.jpg?t=1797530043\" ></div>\n            <div class=\"responsive_search_name_combined\">\n                <div class=\"search_name ellipsis\">\n                    <span class=\"title\">Train Simulator Classic</span>\n                </div>\n\t\t\t\t<div class=\"search_platforms\">\n\t\t\t\t\t<span class=\"platform_img win\"></span>\t\t\t\t</div>\n                <div class=\"search_released responsive_secondrow\">\n                    17 sept. 2015                </div>\n                <div class=\"search_reviewscore responsive_secondrow\">\n                                            <span class=\"search_review_summary positive\" data-tooltip-html=\"plutôt positives&lt;br&gt;72 % des 921 évaluations des utilisateurs et utilisatrices pour ce jeu sont positives.&lt;br&gt;&lt;br&gt;Le score d'évaluation de ce produit est calculé à partir des évaluations rédigées dans votre langue, en fonction de vos préférences.\"></span>\n                                    </div>\n\n\n                <div class=\"search_price_discount_combined responsive_secondrow\" data-price-final=\"599\">\n                    <div class=\"search_discount_and_price responsive_secondrow\">\n                        <div class=\"discount_block search_discount_block\" data-price-final=\"599\" data-bundlediscount=\"0\" data-discount=\"80\"><div class=\"discount_pct\" aria-hidden=\"true\" data-tooltip-text=\"Remise à durée limitée par rapport au prix normal\">-80%</div><div class=\"discount_prices\" aria-hidden=\"true\"><div class=\"discount_original_price\">29,99€</div><div class=\"discount_final_price\">5,99€</div></div><span class=\"discount_aria_label\">80 % de réduction. Prix habituel : 29,99€. Après remise : 5,99€</span></div>                    </div>\n                </div>\n            </div>\n\n        </a>"
    ]
   },
-  "GOG_erreur": "ValueError: GOG giveaway title, link or end date missing"
+  "GOG": {
+   "http": 200,
+   "giveaway": true,
+   "title": "Memoria",
+   "end": "2026-12-28T16:00:59+02:00",
+   "end_date_available": true
+  }
  },
  "translations": {
-  "steam|Mystery Game 12 - Holiday Sale 2026": "",
-  "steam|DEATHLOOP": "DEATHLOOP est un FPS next-gen d'Arkane Lyon, le studio acclamé à l'origine de Dishonored. Dans DEATHLOOP, deux assassins rivaux sont piégés dans une mystérieuse boucle temporelle sur l'île de Blackreef, condamnés à répéter la même journée pour l'éternité.",
+  "fr-v2|d8936243fb53726648cbf8efb40602a9cf90a3d80fdaa7f9849e7522ef6ff5a0": "Jeu mystère 12 - Promotions des fêtes 2026",
   "steam|UNBEATABLE": "UNBEATABLE est un jeu de rythme dans lequel la musique est illégale et dans lequel vous commettez des crimes. Suivez l'histoire de Mélodie et de son groupe en cavale dans une expérience narrative haute en couleur et alimentée par un gameplay d'arcade rythmique sans faille.",
-  "steam|WarBreeds": "Warbreeds is a strategy game where the objective is to become the ruler of the fallen Empire. Defeat your enemies and steal their genetic material to expand your clan’s skills and firepower. Engineer and customize your army with a vast mixture of advanced bio-technological weaponry.",
+  "fr-v2|c60fcd85c26347d72c174b3b1a954c060318e33f0351f6f8cb0dd162c0514328": "Warbreeds est un jeu de stratégie dont l’objectif est de devenir le souverain de l’Empire déchu. Vainquez vos ennemis et volez leur matériel génétique pour développer les compétences et la puissance de feu de votre clan. Concevez et personnalisez votre armée grâce à un vaste éventail d’armements biotechnologiques de pointe.",
   "steam|Arcadia Fallen": "Jouez le rôle d’un/e jeune apprenti/e alchimiste qui est lié contre son gré à un esprit illégale. Soudainement entraîné dans une guerre entre l’humanité et la magie, vous et votre esprit doivent unir avec un groupe de héros improbables pour éviter leur sort malheureux.",
   "steam|Warhammer 40,000: Space Marine: Master Crafted Edition": "Warhammer 40,000: Space Marine fait son grand retour. Amélioré pour une nouvelle génération ! Découvrez des améliorations graphiques et de qualité de vie qui élèvent l'expérience Warhammer 40,000: Space Marine au niveau ultime.",
   "steam|Bloodshed": "Bloodshed est un FPS Roguelite de survie ; une fusion exaltante d'éléments Roguelite et de combat d'action FPS \"Survivors-like\" aux visuels retro.",
   "steam|Abriss: Build to Destroy": "ABRISS est un jeu de destruction et de construction atmosphérique basé sur la physique.Construis des structures à partir de différentes pièces et fais-les s'écraser sur tes cibles.",
   "steam|The Coma 2B: Catacomb": "The Coma 2B: Catacomb est une aventure de survival horror. C'est la préhistoire de The Coma 2: Vicious Sisters et sert de lien narratif pour l'ensemble de la série. Vous incarnez à nouveau Youngho, le héros de The Coma 1 et vous vous aventurez une nouvelle fois dans la terrifiante dimension miroir…",
   "steam|Unrailed!": "Unrailed! est un jeu multijoueur en co-op où vous devez construire une voie de chemin de fer avec vos amis, à travers des mondes infinis générés de manière procédurale. Rencontrez les autochtones, améliorez votre train et empêchez-le de dérailler !",
+  "fr-v2|111e1debd529873717704f7adf9d8761bca4a542a163dea1484a28decae9ea29": "Memoria est actuellement gratuit sur GOG, sans DRM et à conserver. Memoria est un jeu d'aventure fantastique de type « point and click » qui se déroule dans l'univers de The Dark Eye et suit deux héros séparés par 500 ans.",
   "steam|Together After Dark": "Together After Dark est une expérience de jeu d'horreur coopératif à 4 joueurs qui vous entraînera, avec vos amis, dans un voyage glaçant vers l'inconnu. Plongez dans une forêt sombre et dangereuse remplie de mystères troublants et d'énergies maléfiques.",
-  "steam|The Seven Enchantments": "A first-person folk horror story about a scammer exorcist priest trapped in a cursed 19th-century village. Investigate the seven deadly sins by day and survive the forest spirits that hunt you at night.",
-  "steam|Memoria": "",
-  "steam|Hotdog Killer": "A serial killer nicknamed \"The Hotdog Killer\" is suffocating victims on the streets. Recruited by an FBI agent, you must run your late-night hotdog cart and closely observe suspicious customer behavior to identify the murderer before he strikes again.",
-  "steam|Labyrinthine Dreams": "Labyrinthine Dreams is a short puzzle game about overcoming the scars of the past and following the right path, even in the face of overwhelming challenges.",
-  "steam|What Happened to Squad 7": "What happened to Squad 7 is a military visual novel where you will decide the outcome of the world, what members of the cast live and die, and Orion, the Frontman of Squad 7 which you play as. Will you follow orders? Or will you dig deeper beyond what you're given clearance?",
-  "steam|Exit Limbo: Opening": "Exit Limbo : Opening is the first chapter of a neo-retro side-scrolling beat ’em up with adventure elements, elaborated fighting mechanics, memorable enemies and a truly unique setting and visual art style",
-  "steam|Calico": "Calico is a day-in-the-life community sim game where you are given an important and adorable task: rebuild the town’s cat café and fill it with cute and cuddly creatures! Build up your café by filling it with cute furniture, fun decorations, yummy pastries, and get it bustling with animals again!",
+  "fr-v2|8b3dc8f4d4548a866663d083a976b9a47de552e5ee5a0c2f4fc0535db963b8fa": "Explorez un village maudit dès aujourd’hui ! The Seven Enchantments est disponible gratuitement sur l’Epic Games Store grâce à une offre spéciale du développeur. The Seven Enchantments est une aventure d’horreur folklorique à la première personne de Revolt Entertainment.",
+  "steam|DEATHLOOP": "DEATHLOOP est un FPS next-gen d'Arkane Lyon, le studio acclamé à l'origine de Dishonored. Dans DEATHLOOP, deux assassins rivaux sont piégés dans une mystérieuse boucle temporelle sur l'île de Blackreef, condamnés à répéter la même journée pour l'éternité.",
+  "fr-v2|585cb9270118a6f0c1fc89fb88a9967b7e853484f600d09ee45c8bffe6613512": "Hotdog Killer est exactement aussi ridicule qu’il en a l’air. Il est actuellement gratuit sur itch.io, alors profitez du jeu complet tant que la promotion dure. Un petit jeu indépendant bizarre à ajouter à la collection.",
+  "fr-v2|c3d27b8e8da616087ea4f3b69c6d8abc1fcd3778ab85c8892afd607d265f7211": "Labyrinthine Dreams est un jeu d'aventure et de réflexion qui se déroule dans les rêves et les cauchemars de Beth. Il est gratuit sur itch.io pendant les soldes d’hiver. Parcourez les labyrinthes et découvrez ce qui la hante.",
+  "fr-v2|5c881e39819b7b9f18092150027ae42e0e06877d8b761ef4a75f452397cb183c": "What Happened to Squad 7 est un court jeu indépendant d’horreur et de mystère qui raconte l’histoire d’une équipe qui a disparu. Il est gratuit sur itch.io pendant les soldes d’hiver. Découvrez ce qui leur est arrivé — si vous l’osez.",
+  "fr-v2|eff858d25a987ee0d79226fbdf3df6e51f46b9f6296909f75491b468ee2ea2b4": "Gagnez Exit Limbo: Opening gratuitement via IndieGala ! Exit Limbo: Opening est un beat ’em up rétro à défilement horizontal avec de superbes graphismes ! Découvrez-le !",
+  "fr-v2|fbc31a988c013d8494e576eabd3626319ff1e5ed7276cdd9e3186ab2bbb2d0af": "Calico est un jeu de simulation de vie quotidienne convivial qui consiste à reconstruire un café à chats. Il est gratuit sur l’application mobile Epic Games Store cette semaine, alors profitez-en avant la fin de l’offre. Décorez le café, remplissez-le d’animaux adorables et aidez les habitants de la ville à satisfaire leurs demandes.",
   "steam|NIGHTBELL": "Nightbell est un jeu d’horreur à la première personne, se déroulant la veille de Noël du point de vue d’un garçon resté à la maison avec sa mère.",
   "steam|Dire Echo": "Dire Echo est un walking simulator d’horreur psychologique qui plonge les joueurs dans l’atmosphère étrange et oppressante de l’espace profond abandonné.",
-  "steam|Liminal Lane": "Welcome to Liminal Lane. A short, single player, first person, atmospheric walking simulator. A nostalgic, surreal experience exploring Liminal Spaces. Uncover the secrets of Liminal Lane and escape the Lucid Dreams and Haunting Nightmares.",
-  "steam|Easy as Pi": "Easy as Pi is a challenging speed-running game where you only have 3.14 seconds to beat each level! Traverse through different areas and collect P.I.E.S. all while zooming around at the speed of Pi!",
-  "steam|Assassin at Crimson Keep": "Assassin at Crimson Keep is a short, point and click visual novel set in a dark, quasi-fantasy world. After a botched assassination attempt, you pursue the King into his lair known as the Crimson Keep. Your small choices can have great consequences, either for good or for evil.",
-  "steam|Liminal Space Holiday": "Take a break from life and enjoy a Liminal Space Holiday. A Relaxing Liminal Space Adventure full of Beautiful Atmospheric Nostalgic Locations and Artwork.",
-  "steam|Madness Inside": "\"Madness Inside\"\" immerses you in the dark depths of an abandoned psychiatric hospital, where horrifying experiments were once conducted. Police Lieutenant Vic Voight, in pursuit of a dangerous criminal, unexpectedly finds himself trapped in this nightmarish place.",
-  "steam|The Lost Painter": "Welcome to The Lost Painter, A single player, first person, atmospheric walking simulator exploring liminal spaces. Enter your Paintings and explore a world full of mystery and Horror. Storm the beaches of Normandy, Get lost in the Backroooms and Survive the Devils Labyrinth.",
-  "steam|Maze Burrow": "An echidna wakes up one day to find its cozy burrow turned into a giant maze by an evil mole gang! Solve puzzles to progress through the burrow, defeat the mole gang, and escape to freedom in this Sokoban-inspired puzzler.",
-  "steam|Courier of the Dead": "",
-  "steam|Bunnyhop": "A simple, yet challenging, 2D platforming game based in a world of exploration and hope.",
+  "fr-v2|c62e7d2aae76520382be480faaa9b226d1b16cefe51b218cdd46039f67f8b1a3": "Prêt pour une petite promenade ? Obtenez Liminal Lane gratuitement sur itch.io jusqu’au 1er janvier. Liminal Lane est un très court simulateur de marche à la première personne en 3D.",
+  "fr-v2|977413371802062ebf3ab2c7d62324422c735f5eff9e55101dbc17b229a2a933": "Easy as Pi est un petit jeu de réflexion sur... pi, bien sûr. Il est gratuit sur itch.io pendant les soldes d’hiver, au lieu de 3,14 $ ; bien sûr, c’est logique. Un jeu court et amusant à ajouter à votre bibliothèque.",
+  "fr-v2|45da82156ccd1593b5d4442c211592dfa83e8b05a0ae2a184723554d5b24cf93": "Téléchargez Assassin at Crimson Keep gratuitement via itch.io ! Assassin at Crimson Keep est un court roman visuel se déroulant dans un monde sombre ! Découvrez-le !",
+  "fr-v2|1a09d5604aa2934530cfad8117cfd8f421789611851ca9b3c05ab641332f7639": "Profitez de Liminal Space Holiday ! Obtenez Liminal Space Holiday gratuitement via Itch.io ! Liminal Space Holiday est un jeu d’aventure rétro nostalgique avec des graphismes 3D.",
+  "fr-v2|aed67922ee42d9f00a2672304159c864003a6ac362cb00946d8f855746017fc9": "Téléchargez Madness Inside gratuitement sur Itch.io ! Madness Inside est un simulateur de marche psychologique indépendant dans lequel vous explorez un hôpital psychiatrique.",
+  "fr-v2|b0c2fab08e0952e3cac44f1b557ce67c0d13bf77c6f4f720dd9fb6175fda03a0": "Vous aimez les espaces liminaux ? Vous pouvez télécharger The Lost Painter gratuitement sur itch.io. Il s’agit d’un jeu de simulation de marche atmosphérique à la première personne et en solo.",
+  "fr-v2|e15f4ececd5aab20b0c324b0f8158ee3f0c9eaec63fbefba19ee9333ea63456e": "Il est temps de riposter contre les taupes ! Téléchargez Maze Burrow gratuitement sur itch.io. Maze Burrow est un jeu de réflexion indépendant inspiré de Sokoban, qui consiste à pousser et à tirer des blocs.",
+  "fr-v2|82b2d622bbce71a0b0228e1aaf44e1617a7bc35776ff4a9b1f76bf38008bc895": "Certaines livraisons sont plus lourdes que d’autres. Courier of the Dead est un jeu d’aventure psychologique à progression lente dans lequel vous transportez des messages des morts afin que leurs âmes puissent enfin reposer en paix. Il est gratuit sur l’Epic Games Store pendant une durée limitée, alors profitez-en avant que cet itinéraire ne se referme définitivement !",
+  "fr-v2|a7dc0a6bee4d055a3c32c5c4fae2e830818f4a95022e1978d97b3816b5f1cc9a": "Sautez dans un jeu adorable ! Bunnyhop est un petit jeu d’aventure convivial à défilement horizontal qui se déroule dans la vallée de Cloverbell, où vous sauterez à travers les quatre saisons en récoltant des légumes frais et en sauvant vos amis lapins. Et en ce moment, vous pouvez l’obtenir gratuitement pour le conserver sur l’Epic Games Store jusqu’au 31 décembre 2026. Alors, ne le laissez pas s’échapper !",
   "steam|Will Glow the Wisp": "Naviguez dans des labyrinthes psychédéliques sur des rythmes électorniques. Imaginez un mélange entre Super Meat Boy et Geometry Wars.",
-  "steam|PInlody Midnight Gold": "",
-  "steam|Wondering Heart": "",
+  "fr-v2|120a3df39310b7c28be3ddd0c4e8b2139cc413e5c602b0a7ca068486bd020d5f": "Obtenez PInlody Midnight Gold gratuitement sur l’Epic Games Store ! PInlody Midnight Gold est un jeu de flipper en 2D.",
+  "fr-v2|ec14517c51287bed5da3fd09daf21b18059206a5bd36a74d904e1efe87f35bef": "Téléchargez Wondering Heart gratuitement sur l’Epic Games Store ! Wondering Heart est un jeu de puzzle d’images casual en 2D avec 21 scènes illustrées. Découvrez-le !",
   "steam|Rulebound": "Rulebound est un jeu incrémental d’horreur surréaliste où votre survie dépend de votre attention. Piégé dans le Vide, jouez à fusionner des disques sur un vieux téléviseur à tube. Achetez des améliorations et forgez 3 Disques d’Or tout en surveillant les entités dans l’ombre.",
   "steam|Mysterious House": "Guidez vos compagnons copieurs dans des puzzles de plateformes et de logique. Utilisez téléporteurs, portes et blocs cassables pour atteindre la sortie de chaque niveau tout en protégeant vos alliés des fosses et des pièges.",
   "steam|My Darkest Witch": "Ma Sorcière la plus sombre est une arène de survie où vous, en tant que mage de l'Ordre de la Lumière, combattez des hordes de monstres hérétiques, essayant de nettoyer la terre de la peste.",
   "steam|ANCIENT EVIL": "Ancient Evil est un jeu de rôle tactique avec des éléments de puzzle dans lequel vous devez passer par des tests cruels et gagner une bataille décisive avec l'ennemi. Utilisez des armes, des armures et des potions, surmontez les pièges et résolvez les défis sur le chemin de la victoire!",
   "steam|Last Room": "Plongez dans le monde des énigmes sombres et des mystères anciens. Résolvez des énigmes, explorez des pièces sombres et résolvez des secrets pour survivre dans cet endroit effrayant et mystérieux. Où chacune de vos décisions compte.",
   "steam|Best Plumber": "Aider le jeune plombier retenir l'eau dans la bonne direction aussi vite que vous le pouvez.",
-  "steam|Battle Ram": "",
+  "fr-v2|4b00ded3b1d6f73edab9c67d72a70a3ce021a26021308d35df05d253e1d6768b": "Devenez l'agneau combattant que vous êtes destiné à être ! Battle Ram est gratuit cette semaine sur IndieGala, téléchargez-le maintenant ! Battle Ram est un jeu d'action en 2D avec des agneaux et des robots combattants.",
   "steam|Dwarven Realms": "Affrontez des hordes colossales et déchaînez des pouvoirs qui noient l'écran sous le chaos. Plongez dans la plus forte densité d'ennemis de tous les ARPG 3D et massacrez-les tous. Pouvoirs épiques, builds sur mesure et possibilités infinies dans un ARPG survolté.",
-  "steam|Sleep Demon": "Ever wondered what it is like to experience Sleep Paralysis? A Single player Phycological Horror Walking Simulator exploring the horrors of Sleep Paralysis, Lucid dreaming and Liminal Spaces, all based on my own personal experiences.",
+  "fr-v2|3bc5c6d4a70c000e8d2518c29cb90d9d3746c58ca620bcd8158d8801a9ba77dc": "Téléchargez Sleep Demon gratuitement sur Itch.io, un jeu de simulation de marche solo indépendant sur la paralysie du sommeil.",
   "steam|GigaBash": "Établissez votre règne parmi les titans ! GigaBash est un jeu de combat multijoueur en arène avec des héros surdimensionnés inspirés des films de kaijū, des attaques spéciales dévastatrices et des environnements entièrement destructibles.",
-  "steam|Sharknado VR": "",
-  "steam|Dual Chroma: Academy Carols": "Spend Winter break with the popular and unapproachable Prince of the Empire in this cozy and heartwarming Magic Academy visual novel"
+  "fr-v2|e899d6207b8861f19816f6e0a9b4ecbd59302abdf180c9d84d21030b37e79bb8": "Prêt à revivre Sharknado ? Obtenez Sharknado VR (Rift S, Rift) gratuitement via Meta. Sharknado VR vous place au cœur de l’action. Pouvez-vous survivre aux requins volants ?",
+  "fr-v2|dd5a5e178067b254b8a990cbfaa426cf28389139ea10ac9f87bc83b16f0bed4a": "Téléchargez Dual Chroma : Academy Carols gratuitement sur itch.io ! Dual Chroma : Academy Carols est un roman visuel de tranche de vie. Découvrez-le si vous êtes fan de ce type de jeu !"
  },
  "games": [
   {
@@ -116,24 +108,11 @@
    "price": "",
    "start": "2026-12-27T16:00:00+00:00",
    "end": "2026-12-28T16:00:00+00:00",
-   "summary": "Mystery Game 12 - Holiday Sale 2026",
-   "summary_lang": "en",
-   "mobile": false,
-   "prime": false
-  },
-  {
-   "source": "Epic",
-   "title": "DEATHLOOP",
-   "store": "Epic",
-   "url": "https://store.epicgames.com/fr/p/deathloop",
-   "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
-   "price": "$59.99",
-   "start": "2026-12-25T16:00:00+00:00",
-   "end": "2026-12-26T16:00:00+00:00",
-   "summary": "DEATHLOOP est un FPS next-gen d'Arkane Lyon, le studio acclamé à l'origine de Dishonored. Dans DEATHLOOP, deux assassins rivaux sont piégés dans une mystérieuse boucle temporelle sur l'île de Blackreef, condamnés à répéter la même journée pour l'éternité.",
+   "summary": "Jeu mystère 12 - Promotions des fêtes 2026",
    "summary_lang": "fr",
    "mobile": false,
-   "prime": false
+   "prime": false,
+   "summary_auto": true
   },
   {
    "source": "Epic",
@@ -158,10 +137,11 @@
    "price": "",
    "start": null,
    "end": "2027-01-08T00:00:00+00:00",
-   "summary": "Warbreeds is a strategy game where the objective is to become the ruler of the fallen Empire. Defeat your enemies and steal their genetic material to expand your clan’s skills and firepower. Engineer and customize your army with a vast mixture of advanced bio-technological weaponry.",
-   "summary_lang": "en",
+   "summary": "Warbreeds est un jeu de stratégie dont l’objectif est de devenir le souverain de l’Empire déchu. Vainquez vos ennemis et volez leur matériel génétique pour développer les compétences et la puissance de feu de votre clan. Concevez et personnalisez votre armée grâce à un vaste éventail d’armements biotechnologiques de pointe.",
+   "summary_lang": "fr",
    "mobile": false,
-   "prime": true
+   "prime": true,
+   "summary_auto": true
   },
   {
    "source": "Amazon",
@@ -248,6 +228,21 @@
    "prime": true
   },
   {
+   "source": "GOG",
+   "title": "Memoria",
+   "store": "GOG",
+   "url": "https://www.gog.com/en/game/memoria",
+   "image": "https://images.gog-statics.com/8cd8ee0340dc6ef06126ad97dadeb91206fde33fadc1371f26fe917c1e76d3e3.png",
+   "price": "$19.99",
+   "start": null,
+   "end": "2026-12-28T16:00:59+02:00",
+   "summary": "Memoria est actuellement gratuit sur GOG, sans DRM et à conserver. Memoria est un jeu d'aventure fantastique de type « point and click » qui se déroule dans l'univers de The Dark Eye et suit deux héros séparés par 500 ans.",
+   "summary_lang": "fr",
+   "mobile": false,
+   "prime": false,
+   "summary_auto": true
+  },
+  {
    "source": "GamerPower",
    "title": "Together After Dark",
    "store": "Epic",
@@ -270,22 +265,23 @@
    "price": "$9.99",
    "start": null,
    "end": "2026-12-29T23:59:00+00:00",
-   "summary": "Explore a cursed village today! The Seven Enchantments is free on the Epic Games Store through a special developer giveaway. The Seven Enchantments is a first-person folk horror adventure from Revolt Entertainment.",
-   "summary_lang": "en",
+   "summary": "Explorez un village maudit dès aujourd’hui ! The Seven Enchantments est disponible gratuitement sur l’Epic Games Store grâce à une offre spéciale du développeur. The Seven Enchantments est une aventure d’horreur folklorique à la première personne de Revolt Entertainment.",
+   "summary_lang": "fr",
    "mobile": false,
-   "prime": false
+   "prime": false,
+   "summary_auto": true
   },
   {
    "source": "GamerPower",
-   "title": "Memoria",
-   "store": "GOG",
-   "url": "https://www.gamerpower.com/open/memoria-gog-giveaway",
-   "image": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
-   "price": "$19.99",
+   "title": "DEATHLOOP",
+   "store": "Epic",
+   "url": "https://www.gamerpower.com/open/deathloop-epic-games-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6841b32328955.jpg",
+   "price": "$59.99",
    "start": null,
-   "end": "2026-12-28T23:59:00+00:00",
-   "summary": "Memoria is free on GOG right now, DRM-free to keep. Memoria is a point-and-click fantasy adventure set in The Dark Eye universe, following two heroes separated by 500 years.",
-   "summary_lang": "en",
+   "end": "2026-12-26T23:59:00+00:00",
+   "summary": "DEATHLOOP est un FPS next-gen d'Arkane Lyon, le studio acclamé à l'origine de Dishonored. Dans DEATHLOOP, deux assassins rivaux sont piégés dans une mystérieuse boucle temporelle sur l'île de Blackreef, condamnés à répéter la même journée pour l'éternité.",
+   "summary_lang": "fr",
    "mobile": false,
    "prime": false
   },
@@ -298,10 +294,11 @@
    "price": "$3.50",
    "start": null,
    "end": "2027-01-01T23:59:00+00:00",
-   "summary": "Hotdog Killer is exactly as silly as it sounds. It's free on itch.io right now, so grab the full game while the sale lasts. A weird little indie to add to the pile.",
-   "summary_lang": "en",
+   "summary": "Hotdog Killer est exactement aussi ridicule qu’il en a l’air. Il est actuellement gratuit sur itch.io, alors profitez du jeu complet tant que la promotion dure. Un petit jeu indépendant bizarre à ajouter à la collection.",
+   "summary_lang": "fr",
    "mobile": false,
-   "prime": false
+   "prime": false,
+   "summary_auto": true
   },
   {
    "source": "GamerPower",
@@ -312,10 +309,11 @@
    "price": "$5.00",
    "start": null,
    "end": "2027-01-05T23:59:00+00:00",
-   "summary": "Labyrinthine Dreams is a puzzle adventure through Beth's dreams and nightmares. It's free on itch.io during the winter sale. Work through the mazes and figure out what's haunting her.",
-   "summary_lang": "en",
+   "summary": "Labyrinthine Dreams est un jeu d'aventure et de réflexion qui se déroule dans les rêves et les cauchemars de Beth. Il est gratuit sur itch.io pendant les soldes d’hiver. Parcourez les labyrinthes et découvrez ce qui la hante.",
+   "summary_lang": "fr",
    "mobile": false,
-   "prime": false
+   "prime": false,
+   "summary_auto": true
   },
   {
    "source": "GamerPower",
@@ -326,10 +324,11 @@
    "price": "$1.99",
    "start": null,
    "end": "2027-01-05T23:59:00+00:00",
-   "summary": "What Happened to Squad 7 is a short indie horror mystery about a squad that vanished. It's free on itch.io during the winter sale. Dig into what happened to them — if you dare.",
-   "summary_lang": "en",
+   "summary": "What Happened to Squad 7 est un court jeu indépendant d’horreur et de mystère qui raconte l’histoire d’une équipe qui a disparu. Il est gratuit sur itch.io pendant les soldes d’hiver. Découvrez ce qui leur est arrivé — si vous l’osez.",
+   "summary_lang": "fr",
    "mobile": false,
-   "prime": false
+   "prime": false,
+   "summary_auto": true
   },
   {
    "source": "GamerPower",
@@ -340,10 +339,11 @@
    "price": "$6.99",
    "start": null,
    "end": null,
-   "summary": "Score Exit Limbo: Opening for free via IndieGala! Exit Limbo: Opening is a retro side-scrolling beat ’em up with great graphics! Check it out!",
-   "summary_lang": "en",
+   "summary": "Gagnez Exit Limbo: Opening gratuitement via IndieGala ! Exit Limbo: Opening est un beat ’em up rétro à défilement horizontal avec de superbes graphismes ! Découvrez-le !",
+   "summary_lang": "fr",
    "mobile": false,
-   "prime": false
+   "prime": false,
+   "summary_auto": true
   },
   {
    "source": "GamerPower",
@@ -354,10 +354,11 @@
    "price": "$11.99",
    "start": null,
    "end": "2026-12-31T23:59:00+00:00",
-   "summary": "Calico is a cozy day-in-the-life sim about rebuilding a cat café. It's free on the Epic Games Store mobile app this week, so claim it before the offer ends. Decorate the café, fill it with cute animals and help the townsfolk with their requests.",
-   "summary_lang": "en",
+   "summary": "Calico est un jeu de simulation de vie quotidienne convivial qui consiste à reconstruire un café à chats. Il est gratuit sur l’application mobile Epic Games Store cette semaine, alors profitez-en avant la fin de l’offre. Décorez le café, remplissez-le d’animaux adorables et aidez les habitants de la ville à satisfaire leurs demandes.",
+   "summary_lang": "fr",
    "mobile": true,
-   "prime": false
+   "prime": false,
+   "summary_auto": true
   },
   {
    "source": "GamerPower",
@@ -396,10 +397,11 @@
    "price": "$1.99",
    "start": null,
    "end": "2027-01-01T23:59:00+00:00",
-   "summary": "Ready for a short walk? Grab Liminal Lane for free on itch.io until January 1st. Liminal Lane is a very short 3d first person walking simulator.",
-   "summary_lang": "en",
+   "summary": "Prêt pour une petite promenade ? Obtenez Liminal Lane gratuitement sur itch.io jusqu’au 1er janvier. Liminal Lane est un très court simulateur de marche à la première personne en 3D.",
+   "summary_lang": "fr",
    "mobile": false,
-   "prime": false
+   "prime": false,
+   "summary_auto": true
   },
   {
    "source": "GamerPower",
@@ -410,10 +412,11 @@
    "price": "$3.14",
    "start": null,
    "end": "2027-01-05T23:59:00+00:00",
-   "summary": "Easy as Pi is a tiny puzzle game about... pi, obviously. It's free on itch.io during the winter sale, down from $3.14 because of course it is. A short, silly one to add to the library.",
-   "summary_lang": "en",
+   "summary": "Easy as Pi est un petit jeu de réflexion sur... pi, bien sûr. Il est gratuit sur itch.io pendant les soldes d’hiver, au lieu de 3,14 $ ; bien sûr, c’est logique. Un jeu court et amusant à ajouter à votre bibliothèque.",
+   "summary_lang": "fr",
    "mobile": false,
-   "prime": false
+   "prime": false,
+   "summary_auto": true
   },
   {
    "source": "GamerPower",
@@ -424,10 +427,11 @@
    "price": "$4.99",
    "start": null,
    "end": "2027-01-05T23:59:59+00:00",
-   "summary": "Download Assassin at Crimson Keep for free via itch.io! Assassin at Crimson Keep is a short visual novel set in a dark world! Check it out!",
-   "summary_lang": "en",
+   "summary": "Téléchargez Assassin at Crimson Keep gratuitement via itch.io ! Assassin at Crimson Keep est un court roman visuel se déroulant dans un monde sombre ! Découvrez-le !",
+   "summary_lang": "fr",
    "mobile": false,
-   "prime": false
+   "prime": false,
+   "summary_auto": true
   },
   {
    "source": "GamerPower",
@@ -438,10 +442,11 @@
    "price": "$3.00",
    "start": null,
    "end": "2027-01-01T23:59:00+00:00",
-   "summary": "Enjoy a Liminal Space Holiday! Score Liminal Space Holiday for free via Itch.io! Liminal Space Holiday is a retro nostalgic adventure game with 3d graphics.",
-   "summary_lang": "en",
+   "summary": "Profitez de Liminal Space Holiday ! Obtenez Liminal Space Holiday gratuitement via Itch.io ! Liminal Space Holiday est un jeu d’aventure rétro nostalgique avec des graphismes 3D.",
+   "summary_lang": "fr",
    "mobile": false,
-   "prime": false
+   "prime": false,
+   "summary_auto": true
   },
   {
    "source": "GamerPower",
@@ -452,10 +457,11 @@
    "price": "$6.99",
    "start": null,
    "end": "2026-12-31T23:59:59+00:00",
-   "summary": "Download Madness Inside for free on Itch.io! Madness Inside is an indie psychological walking simulator where you explore a psychiatric hospital.",
-   "summary_lang": "en",
+   "summary": "Téléchargez Madness Inside gratuitement sur Itch.io ! Madness Inside est un simulateur de marche psychologique indépendant dans lequel vous explorez un hôpital psychiatrique.",
+   "summary_lang": "fr",
    "mobile": false,
-   "prime": false
+   "prime": false,
+   "summary_auto": true
   },
   {
    "source": "GamerPower",
@@ -466,10 +472,11 @@
    "price": "$2.99",
    "start": null,
    "end": "2027-01-01T23:59:00+00:00",
-   "summary": "Are you into liminal spaces? You can grab The Lost Painter for free on itch.io, it’s a single-player, first-person atmospheric walking sim.",
-   "summary_lang": "en",
+   "summary": "Vous aimez les espaces liminaux ? Vous pouvez télécharger The Lost Painter gratuitement sur itch.io. Il s’agit d’un jeu de simulation de marche atmosphérique à la première personne et en solo.",
+   "summary_lang": "fr",
    "mobile": false,
-   "prime": false
+   "prime": false,
+   "summary_auto": true
   },
   {
    "source": "GamerPower",
@@ -480,10 +487,11 @@
    "price": "$2.99",
    "start": null,
    "end": "2027-01-05T23:59:00+00:00",
-   "summary": "It’s time to fight back against the moles! Grab Maze Burrow for free on itch.io. Maze Burrow is a indie Sokoban-inspired puzzle game that involves pushing and pulling blocks.",
-   "summary_lang": "en",
+   "summary": "Il est temps de riposter contre les taupes ! Téléchargez Maze Burrow gratuitement sur itch.io. Maze Burrow est un jeu de réflexion indépendant inspiré de Sokoban, qui consiste à pousser et à tirer des blocs.",
+   "summary_lang": "fr",
    "mobile": false,
-   "prime": false
+   "prime": false,
+   "summary_auto": true
   },
   {
    "source": "GamerPower",
@@ -494,10 +502,11 @@
    "price": "$6.99",
    "start": null,
    "end": "2027-01-03T23:59:00+00:00",
-   "summary": "Some deliveries are heavier than others. Courier of the Dead is a slow-burn psychological adventure game where you carry messages from the dead so their souls can finally rest. It is free to keep on the Epic Games Store for a limited time, so grab it before this route closes for good!",
-   "summary_lang": "en",
+   "summary": "Certaines livraisons sont plus lourdes que d’autres. Courier of the Dead est un jeu d’aventure psychologique à progression lente dans lequel vous transportez des messages des morts afin que leurs âmes puissent enfin reposer en paix. Il est gratuit sur l’Epic Games Store pendant une durée limitée, alors profitez-en avant que cet itinéraire ne se referme définitivement !",
+   "summary_lang": "fr",
    "mobile": false,
-   "prime": false
+   "prime": false,
+   "summary_auto": true
   },
   {
    "source": "GamerPower",
@@ -508,10 +517,11 @@
    "price": "$4.99",
    "start": null,
    "end": "2026-12-31T23:59:00+00:00",
-   "summary": "Hop into something adorable! Bunnyhop is a cozy little side-scrolling adventure set in Cloverbell Valley, where you'll bounce through all four changing seasons gathering fresh veggies and rescuing your bunny buddies. And right now you can grab it free to keep on the Epic Games Store until December 31, 2026, so don't let this one hop away!",
-   "summary_lang": "en",
+   "summary": "Sautez dans un jeu adorable ! Bunnyhop est un petit jeu d’aventure convivial à défilement horizontal qui se déroule dans la vallée de Cloverbell, où vous sauterez à travers les quatre saisons en récoltant des légumes frais et en sauvant vos amis lapins. Et en ce moment, vous pouvez l’obtenir gratuitement pour le conserver sur l’Epic Games Store jusqu’au 31 décembre 2026. Alors, ne le laissez pas s’échapper !",
+   "summary_lang": "fr",
    "mobile": false,
-   "prime": false
+   "prime": false,
+   "summary_auto": true
   },
   {
    "source": "GamerPower",
@@ -536,10 +546,11 @@
    "price": "$4.99",
    "start": null,
    "end": "2027-01-09T23:59:00+00:00",
-   "summary": "Claim PInlody Midnight Gold for free on Epic Games Store! PInlody Midnight Gold is a 2d pinball game.",
-   "summary_lang": "en",
+   "summary": "Obtenez PInlody Midnight Gold gratuitement sur l’Epic Games Store ! PInlody Midnight Gold est un jeu de flipper en 2D.",
+   "summary_lang": "fr",
    "mobile": false,
-   "prime": false
+   "prime": false,
+   "summary_auto": true
   },
   {
    "source": "GamerPower",
@@ -550,10 +561,11 @@
    "price": "$4.99",
    "start": null,
    "end": "2027-01-09T23:59:00+00:00",
-   "summary": "Download Wondering Heart for free via Epic Games Store! Wondering Heart is a 2d casual picture puzzle game with 21 illustrated scenes, Check it out!",
-   "summary_lang": "en",
+   "summary": "Téléchargez Wondering Heart gratuitement sur l’Epic Games Store ! Wondering Heart est un jeu de puzzle d’images casual en 2D avec 21 scènes illustrées. Découvrez-le !",
+   "summary_lang": "fr",
    "mobile": false,
-   "prime": false
+   "prime": false,
+   "summary_auto": true
   },
   {
    "source": "GamerPower",
@@ -648,10 +660,11 @@
    "price": "$29.99",
    "start": null,
    "end": null,
-   "summary": "Become the battle lamb you were born to be! Battle Ram is free this week on IndieGala, download it now! Battle Ram is a 2d action-packed game with lambs and battling robots.",
-   "summary_lang": "en",
+   "summary": "Devenez l'agneau combattant que vous êtes destiné à être ! Battle Ram est gratuit cette semaine sur IndieGala, téléchargez-le maintenant ! Battle Ram est un jeu d'action en 2D avec des agneaux et des robots combattants.",
+   "summary_lang": "fr",
    "mobile": false,
-   "prime": false
+   "prime": false,
+   "summary_auto": true
   },
   {
    "source": "GamerPower",
@@ -676,10 +689,11 @@
    "price": "$1.99",
    "start": null,
    "end": "2027-01-01T23:59:00+00:00",
-   "summary": "Download Sleep Demon for free on Itch.io, a indie single player walking simulator game about sleep paralysis.",
-   "summary_lang": "en",
+   "summary": "Téléchargez Sleep Demon gratuitement sur Itch.io, un jeu de simulation de marche solo indépendant sur la paralysie du sommeil.",
+   "summary_lang": "fr",
    "mobile": false,
-   "prime": false
+   "prime": false,
+   "summary_auto": true
   },
   {
    "source": "GamerPower",
@@ -704,10 +718,11 @@
    "price": "$1.99",
    "start": null,
    "end": null,
-   "summary": "Ready to relive Sharknado? Grab Sharknado VR (Rift S, Rift) for free via Meta. Sharknado VR puts you in the middle of the action. Can you survive the flying sharks?",
-   "summary_lang": "en",
+   "summary": "Prêt à revivre Sharknado ? Obtenez Sharknado VR (Rift S, Rift) gratuitement via Meta. Sharknado VR vous place au cœur de l’action. Pouvez-vous survivre aux requins volants ?",
+   "summary_lang": "fr",
    "mobile": false,
-   "prime": false
+   "prime": false,
+   "summary_auto": true
   },
   {
    "source": "GamerPower",
@@ -718,10 +733,11 @@
    "price": "$2.00",
    "start": null,
    "end": null,
-   "summary": "Grab Dual Chroma: Academy Carols for free on itch.io! Dual Chroma: Academy Carols is a slice-of-life Visual Novel. Check it out, If you are a fan of this type of game!",
-   "summary_lang": "en",
+   "summary": "Téléchargez Dual Chroma : Academy Carols gratuitement sur itch.io ! Dual Chroma : Academy Carols est un roman visuel de tranche de vie. Découvrez-le si vous êtes fan de ce type de jeu !",
+   "summary_lang": "fr",
    "mobile": false,
-   "prime": false
+   "prime": false,
+   "summary_auto": true
   }
  ]
 }

@@ -15,11 +15,18 @@ header{position:sticky;top:0;z-index:1;background:#11131a;padding:12px 16px;bord
 h1{font-size:20px;margin:0}
 h2{font-size:18px;margin:24px 0 12px}
 button,select{min-height:48px;padding:0 16px;border:1px solid #3a4052;border-radius:10px;background:#1e2230;color:inherit;font:inherit}
-select{width:100%;margin-top:10px}
+select{width:100%}
 main{max-width:1000px;margin:auto;padding:0 16px 32px}
-label{display:flex;align-items:center;gap:12px;min-height:48px}
-input{width:22px;height:22px}
+.check{display:flex;align-items:center;gap:12px;min-height:48px}
+input{width:22px;height:22px;flex:none}
+#filters{border:1px solid #2a2e3b;border-radius:10px;padding:0 14px}
+#filters summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:600}
+#filters summary::after{content:'▾';margin-left:auto}
+.field{display:block;margin-bottom:12px;color:#a9b0c3;font-size:14px}
+.field select{margin-top:4px;color:#eef0f6;font-size:16px}
 #status{color:#a9b0c3;font-size:14px;margin:12px 0}
+#status div{margin:2px 0}
+#status .warn{color:#ffa64d}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
 .card{background:#1a1d28;border-radius:14px;overflow:hidden}
 .card.done{opacity:.5}
@@ -27,7 +34,12 @@ input{width:22px;height:22px}
 .body{padding:14px}
 .body h3{margin:4px 0 8px;font-size:17px;overflow-wrap:anywhere}
 .store,.date{color:#a9b0c3;font-size:14px}
+.badge{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:6px;background:#343b50;color:#eef0f6;font-size:12px;font-weight:600}
+.badge.new{background:#67d991;color:#10261a}
 .date.soon{color:#ffa64d;font-weight:600}
+.sum{margin:10px 0 0;font-size:15px;line-height:1.45;color:#d0d5e2;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;cursor:pointer}
+.sum.open{display:block}
+.lang{color:#a9b0c3;font-size:13px}
 s{color:#a9b0c3}
 .free{color:#67d991;font-weight:600}
 .actions{display:flex;gap:8px;margin-top:14px}
@@ -39,12 +51,19 @@ footer a{color:#8fb0ff;display:inline-block;padding:14px 14px 14px 0}
 <body>
 <header>
 <div class="top"><h1>Jeux gratuits</h1><button id="refresh">Actualiser</button></div>
-<select id="store" aria-label="Boutique"><option value="">Toutes les boutiques</option></select>
 </header>
 <main>
-<p id="status" role="status">Chargement…</p>
-<label><input type="checkbox" id="hide"> Masquer les jeux récupérés</label>
-<label><input type="checkbox" id="unknown"> Afficher les offres sans prix connu</label>
+<div id="status" role="status">Chargement…</div>
+<details id="filters">
+<summary>Tri et filtres</summary>
+<label class="field">Boutique<select id="store"><option value="">Toutes les boutiques</option></select></label>
+<label class="field">Trier par<select id="sort"><option value="value">Valeur du jeu</option><option value="end">Fin la plus proche</option></select></label>
+<label class="field">Prix normal minimum<select id="min"><option value="0">Tous les prix</option><option value="5">5 et plus</option><option value="10">10 et plus</option><option value="20">20 et plus</option></select></label>
+<label class="field">Appareil<select id="device"><option value="">Tous</option><option value="pc">PC et consoles</option><option value="mobile">Mobile</option></select></label>
+<label class="check"><input type="checkbox" id="hide"> Masquer les jeux récupérés</label>
+<label class="check"><input type="checkbox" id="noend"> Afficher les offres sans date de fin</label>
+<label class="check"><input type="checkbox" id="unknown"> Afficher les offres sans prix connu</label>
+</details>
 <div id="list"></div>
 <footer>
 <h2>Vérifier directement</h2>
@@ -57,62 +76,106 @@ footer a{color:#8fb0ff;display:inline-block;padding:14px 14px 14px 0}
 <script>
 const RAW='https://raw.githubusercontent.com/luluol3853/jeux-gratuits/main/data.json';
 const $=id=>document.getElementById(id);
-let data=null,done=new Set();
-try{done=new Set(JSON.parse(localStorage.getItem('done')||'[]'))}catch{}
-const key=g=>g.store+'|'+g.title+'|'+(g.source==='Epic'?g.end:'');
+const read=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
+const write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const FIELDS=['store','sort','min','device','hide','noend','unknown'];
+const done=new Set(read('done',[]));
+const filters={store:'',sort:'value',min:'0',device:'',hide:false,noend:false,unknown:false,...read('filters',{})};
+let data=null,baseline=null,newVisit=true,hiddenAt=0;
+const key=g=>g.store+'|'+g.title+'|'+(g.mobile?'mobile':'');
+const soon=g=>!!g.start&&new Date(g.start)>Date.now();
+const seenKey=g=>key(g)+(soon(g)?'|bientot':'');
+const value=g=>parseFloat((g.price||'').replace(/[^\d.,]/g,'').replace(',','.'))||0;
+const endOf=g=>g.end?+new Date(g.end):9e15;
 const fmt=d=>new Date(d).toLocaleString('fr-FR',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'});
 function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e}
 function card(g,upcoming){
   const k=key(g),got=done.has(k),c=el('article','card'+(got?' done':''));
   if(/^https:/.test(g.image)){const i=el('img');i.src=g.image;i.alt='';i.loading='lazy';i.onerror=()=>i.remove();c.append(i)}
-  const b=el('div','body');
-  b.append(el('div','store',g.store),el('h3','',g.title));
+  const b=el('div','body'),st=el('div','store',g.store);
+  if(g.mobile)st.append(el('span','badge','Mobile'));
+  if(baseline&&!baseline.has(seenKey(g)))st.append(el('span','badge new','Nouveau'));
+  b.append(st,el('h3','',g.title));
   const p=el('div');
   if(g.price)p.append(el('s','',g.price),' ');
   p.append(el('span','free',upcoming?'Bientôt gratuit':'Gratuit'));
   b.append(p);
-  const left=g.end?new Date(g.end)-Date.now():Infinity;
+  const left=endOf(g)-Date.now();
   b.append(el('div','date'+(!upcoming&&left<1728e5?' soon':''),upcoming?'À partir du '+fmt(g.start):g.end?'Jusqu’au '+fmt(g.end):'Date de fin inconnue'));
+  if(g.summary){
+    const s=el('p','sum',g.summary);
+    if(g.summary_lang==='en')s.prepend(el('span','lang','[En anglais] '));
+    s.onclick=()=>s.classList.toggle('open');
+    b.append(s);
+  }
   const a=el('div','actions');
   if(/^https:/.test(g.url)){const l=el('a','go','Voir l’offre');l.href=g.url;l.target='_blank';l.rel='noopener';a.append(l)}
-  if(!upcoming){const r=el('button','',got?'Annuler':'Récupéré');r.onclick=()=>{got?done.delete(k):done.add(k);try{localStorage.setItem('done',JSON.stringify([...done]))}catch{}render()};a.append(r)}
+  if(!upcoming){const r=el('button','',got?'Annuler':'Récupéré');r.onclick=()=>{got?done.delete(k):done.add(k);write('done',[...done]);render()};a.append(r)}
   b.append(a);c.append(b);return c;
+}
+function showStatus(){
+  const lines=[];
+  lines.push([data.updated?'Données du '+fmt(data.updated):'Première collecte en attente']);
+  if(data.counts){
+    const n=Object.entries(data.counts);
+    if(n.length)lines.push(['Offres trouvées : '+n.map(([k,v])=>k+' '+v).join(' · ')]);
+    if(data.counts.Epic===0)lines.push(['Epic en direct n’a rien renvoyé : vérifiez aussi sur leur site.',1]);
+  }
+  if(data.errors?.length)lines.push(['Sources en panne : '+data.errors.join(', '),1]);
+  if(data.updated&&Date.now()-new Date(data.updated)>864e5)lines.push(['Aucune mise à jour depuis plus de 24 h',1]);
+  $('status').replaceChildren(...lines.map(([t,w])=>el('div',w?'warn':'',t)));
 }
 function render(){
   if(!data)return;
-  const now=Date.now(),chosen=$('store').value;
+  const now=Date.now(),f=filters;
   const stores=[...new Set(data.games.map(g=>g.store))].sort();
   $('store').replaceChildren(new Option('Toutes les boutiques',''),...stores.map(s=>new Option(s,s)));
-  $('store').value=stores.includes(chosen)?chosen:'';
-  const store=$('store').value;
-  const all=data.games.filter(g=>(!g.end||new Date(g.end)>now)&&(!store||g.store===store)&&(g.price||g.source!=='GamerPower'||$('unknown').checked));
-  const soon=g=>g.start&&new Date(g.start)>now;
-  const current=all.filter(g=>!soon(g)&&!($('hide').checked&&done.has(key(g)))).sort((a,b)=>(a.end?+new Date(a.end):9e15)-(b.end?+new Date(b.end):9e15));
+  const store=stores.includes(f.store)?f.store:'';
+  $('store').value=store;
+  const all=data.games.filter(g=>endOf(g)>now
+    &&(!store||g.store===store)
+    &&(!f.device||(f.device==='mobile')===!!g.mobile)
+    &&value(g)>=+f.min
+    &&(g.price||g.source!=='GamerPower'||f.unknown)
+    &&(g.end||g.source!=='GamerPower'||f.noend));
+  const byEnd=(a,b)=>endOf(a)-endOf(b);
+  const current=all.filter(g=>!soon(g)&&!(f.hide&&done.has(key(g)))).sort(f.sort==='end'?byEnd:(a,b)=>value(b)-value(a)||byEnd(a,b));
   const next=all.filter(soon).sort((a,b)=>new Date(a.start)-new Date(b.start));
   $('list').replaceChildren();
   for(const [name,items,up] of [['En ce moment',current,false],['À venir',next,true]]){
     if(up&&!items.length)continue;
     $('list').append(el('h2','',name+' ('+items.length+')'));
     const grid=el('div','grid');grid.append(...items.map(g=>card(g,up)));
-    $('list').append(items.length?grid:el('p','','Aucune offre à afficher.'));
+    $('list').append(items.length?grid:el('p','','Aucune offre à afficher avec ces filtres.'));
   }
-  let s=data.updated?'Données du '+fmt(data.updated)+'.':'Première collecte en attente.';
-  if(data.errors?.length)s+=' Sources en panne : '+data.errors.join(', ')+'.';
-  if(data.updated&&now-new Date(data.updated)>864e5)s+=' Attention : aucune mise à jour depuis plus de 24 h.';
-  $('status').textContent=s;
+  showStatus();
+}
+function markSeen(){
+  const seen=read('seen',null);
+  if(newVisit){baseline=seen?new Set(seen):null;newVisit=false}
+  if(!data.updated)return;
+  write('seen',[...new Set([...(seen||[]),...data.games.map(seenKey)])].slice(-1500));
 }
 async function load(){
   $('refresh').disabled=true;
   try{
     for(const u of [RAW,'data.json']){
-      try{const r=await fetch(u+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)continue;data=await r.json();render();return}catch{}
+      try{const r=await fetch(u+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)continue;data=await r.json();markSeen();render();return}catch{}
     }
     $('status').textContent='Chargement impossible. Vérifiez votre connexion puis appuyez sur Actualiser.';
   }finally{$('refresh').disabled=false}
 }
 $('refresh').onclick=load;
-for(const id of ['store','hide','unknown'])$(id).onchange=render;
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+for(const id of FIELDS){
+  const e=$(id),prop=e.type==='checkbox'?'checked':'value';
+  e[prop]=filters[id];
+  e.onchange=()=>{filters[id]=e[prop];write('filters',filters);render()};
+}
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden){hiddenAt=Date.now();return}
+  if(Date.now()-hiddenAt>18e5)newVisit=true;
+  load();
+});
 load();
 </script>
 </body>

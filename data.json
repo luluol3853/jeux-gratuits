@@ -1,1 +1,356 @@
-{"updated": null, "errors": [], "games": []}
+{
+ "updated": "2026-12-26T09:43:29.201390+00:00",
+ "errors": [],
+ "games": [
+  {
+   "source": "GamerPower",
+   "title": "Together After Dark",
+   "store": "Epic",
+   "url": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
+   "price": "$2.99",
+   "start": null,
+   "end": "2027-01-02T23:59:00+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "The Seven Enchantments",
+   "store": "Epic",
+   "url": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
+   "price": "$9.99",
+   "start": null,
+   "end": "2026-12-29T23:59:00+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "DEATHLOOP",
+   "store": "Epic",
+   "url": "https://www.gamerpower.com/open/deathloop-epic-games-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6841b32328955.jpg",
+   "price": "$59.99",
+   "start": null,
+   "end": "2026-12-26T23:59:00+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "Memoria",
+   "store": "GOG",
+   "url": "https://www.gamerpower.com/open/memoria-gog-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
+   "price": "$19.99",
+   "start": null,
+   "end": "2026-12-28T23:59:00+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "Hotdog Killer",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6b2e83d619786.jpg",
+   "price": "$3.50",
+   "start": null,
+   "end": "2027-01-01T23:59:00+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "Labyrinthine Dreams",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6b2e85f969f1b.jpg",
+   "price": "$5.00",
+   "start": null,
+   "end": "2027-01-05T23:59:00+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "What Happened to Squad 7",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6b2e829d24553.jpg",
+   "price": "$1.99",
+   "start": null,
+   "end": "2027-01-05T23:59:00+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "Exit Limbo: Opening",
+   "store": "Autre",
+   "url": "https://www.gamerpower.com/open/exit-limbo-opening-pc",
+   "image": "https://www.gamerpower.com/offers/1b/6079878af2b57.jpg",
+   "price": "$6.99",
+   "start": null,
+   "end": null
+  },
+  {
+   "source": "GamerPower",
+   "title": "Calico",
+   "store": "Epic",
+   "url": "https://www.gamerpower.com/open/calico-mobile-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg",
+   "price": "$11.99",
+   "start": null,
+   "end": "2026-12-31T23:59:00+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "NIGHTBELL",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/nightbell-itch-io-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6a456f543d3c9.jpg",
+   "price": "$3.99",
+   "start": null,
+   "end": "2026-12-31T23:59:00+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "Dire Echo",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/dire-echo-itchio-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6a27eafa35794.jpg",
+   "price": "$5.99",
+   "start": null,
+   "end": "2026-12-31T23:59:00+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "Liminal Lane",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/69fe517a04b6a.jpg",
+   "price": "$1.99",
+   "start": null,
+   "end": "2027-01-01T23:59:00+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "Easy as Pi",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6b2e80da49f74.jpg",
+   "price": "$3.14",
+   "start": null,
+   "end": "2027-01-05T23:59:00+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "Assassin at Crimson Keep",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/assassin-at-crimson-keep",
+   "image": "https://www.gamerpower.com/offers/1b/62e41a3c35b09.jpg",
+   "price": "$4.99",
+   "start": null,
+   "end": "2027-01-05T23:59:59+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "Liminal Space Holiday",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6aa2ad0a69420.jpg",
+   "price": "$3.00",
+   "start": null,
+   "end": "2027-01-01T23:59:00+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "Madness Inside",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
+   "price": "$6.99",
+   "start": null,
+   "end": "2026-12-31T23:59:59+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "The Lost Painter",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/69e7686e9561b.jpg",
+   "price": "$2.99",
+   "start": null,
+   "end": "2027-01-01T23:59:00+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "Maze Burrow",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/69299d3b3bc10.jpg",
+   "price": "$2.99",
+   "start": null,
+   "end": "2027-01-05T23:59:00+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "Courier of the Dead",
+   "store": "Epic",
+   "url": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg",
+   "price": "$6.99",
+   "start": null,
+   "end": "2027-01-03T23:59:00+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "Bunnyhop",
+   "store": "Epic",
+   "url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
+   "price": "$4.99",
+   "start": null,
+   "end": "2026-12-31T23:59:00+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "Will Glow the Wisp",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio",
+   "image": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
+   "price": "$2.99",
+   "start": null,
+   "end": "2027-01-05T23:59:59+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "PInlody Midnight Gold",
+   "store": "Epic",
+   "url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg",
+   "price": "$4.99",
+   "start": null,
+   "end": "2027-01-09T23:59:00+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "Wondering Heart",
+   "store": "Epic",
+   "url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6b1a056d75138.jpg",
+   "price": "$4.99",
+   "start": null,
+   "end": "2027-01-09T23:59:00+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "Rulebound",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
+   "price": "$6.99",
+   "start": null,
+   "end": "2026-12-31T23:59:00+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "Mysterious House",
+   "store": "Autre",
+   "url": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/68fcca241e9d0.jpg",
+   "price": "$0.99",
+   "start": null,
+   "end": null
+  },
+  {
+   "source": "GamerPower",
+   "title": "My Darkest Witch",
+   "store": "Autre",
+   "url": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/69061997da81d.jpg",
+   "price": "$4.99",
+   "start": null,
+   "end": null
+  },
+  {
+   "source": "GamerPower",
+   "title": "ANCIENT EVIL",
+   "store": "Autre",
+   "url": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/69024dade7c16.jpg",
+   "price": "$4.99",
+   "start": null,
+   "end": null
+  },
+  {
+   "source": "GamerPower",
+   "title": "Last Room",
+   "store": "Autre",
+   "url": "https://www.gamerpower.com/open/last-room-pc-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/68f91bd81c328.jpg",
+   "price": "$29.99",
+   "start": null,
+   "end": null
+  },
+  {
+   "source": "GamerPower",
+   "title": "Best Plumber",
+   "store": "Autre",
+   "url": "https://www.gamerpower.com/open/best-plumber-pc-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/68f40b259de93.jpg",
+   "price": "$29.99",
+   "start": null,
+   "end": null
+  },
+  {
+   "source": "GamerPower",
+   "title": "Battle Ram",
+   "store": "Autre",
+   "url": "https://www.gamerpower.com/open/battle-ram-pc-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/68efabd65f913.jpg",
+   "price": "$29.99",
+   "start": null,
+   "end": null
+  },
+  {
+   "source": "GamerPower",
+   "title": "Dwarven Realms",
+   "store": "Steam",
+   "url": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg",
+   "price": "$9.99",
+   "start": null,
+   "end": null
+  },
+  {
+   "source": "GamerPower",
+   "title": "Sleep Demon",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/sleep-demon-itchio-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/69ca788f5d0d4.jpg",
+   "price": "$1.99",
+   "start": null,
+   "end": "2027-01-01T23:59:00+00:00"
+  },
+  {
+   "source": "GamerPower",
+   "title": "GigaBash",
+   "store": "Autre",
+   "url": "https://www.gamerpower.com/open/gigabash-pc-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/69567c4ee0fa3.jpg",
+   "price": "$24.99",
+   "start": null,
+   "end": null
+  },
+  {
+   "source": "GamerPower",
+   "title": "Sharknado VR",
+   "store": "Autre",
+   "url": "https://www.gamerpower.com/open/sharknado-vr-rift-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/689aece93310e.jpg",
+   "price": "$1.99",
+   "start": null,
+   "end": null
+  },
+  {
+   "source": "GamerPower",
+   "title": "Dual Chroma: Academy Carols",
+   "store": "itch.io",
+   "url": "https://www.gamerpower.com/open/dual-chroma-academy-carols-itch-io-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/63c6f67bb9c8b.jpg",
+   "price": "$2.00",
+   "start": null,
+   "end": null
+  }
+ ]
+}

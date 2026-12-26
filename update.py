@@ -21,6 +21,10 @@ STORES = [("epic", "Epic"), ("gog", "GOG"), ("amazon", "Amazon"),
           ("origin", "EA"), ("steam", "Steam"), ("xbox", "Xbox"),
           ("playstation", "PlayStation"), ("switch", "Switch"),
           ("android", "Android"), ("ios", "iOS")]
+FR_WORDS = set("le la les un une des du de et est dans vous votre vos pour sur avec "
+               "qui que où au aux ce cette en par".split())
+EN_WORDS = set("the an and of is are you your to with in for on that this it its "
+               "where by from as".split())
 DIAG = {}
 
 
@@ -49,13 +53,21 @@ def norm(s):
     return re.sub(r"[\W_]+", "", s.lower())
 
 
+def language(text):
+    """Les boutiques renvoient l'anglais quand la fiche n'est pas traduite."""
+    words = re.findall(r"[^\W\d_]+", text.lower())
+    french = sum(w in FR_WORDS for w in words)
+    english = sum(w in EN_WORDS for w in words)
+    return "fr" if french > english else "en"
+
+
 def game(source, title, store, url, image, price, start=None, end=None,
-         summary="", lang="", mobile=False):
+         summary="", mobile=False):
     return {"source": source, "title": title, "store": store, "url": url,
             "image": image, "price": price,
             "start": start.isoformat() if start else None,
             "end": end.isoformat() if end else None,
-            "summary": summary, "summary_lang": lang if summary else "",
+            "summary": summary, "summary_lang": language(summary) if summary else "",
             "mobile": mobile}
 
 
@@ -76,15 +88,19 @@ def from_epic():
             "offers": [[o.get("startDate"), o.get("endDate"),
                         (o.get("discountSetting") or {}).get("discountPercentage")]
                        for o in raw]})
-        if not total.get("originalPrice") or g.get("offerType") in ("DLC", "ADD_ON"):
+        if g.get("offerType") in ("DLC", "ADD_ON"):
             continue
+        # Epic annonce parfois un prix d'origine de 0 pour un jeu payant offert :
+        # c'est la promotion datée à 0 % du prix qui prouve l'offre temporaire.
+        original = total.get("originalPrice") or 0
         offers = []
         for o in raw:
             start, end = parse_date(o.get("startDate")), parse_date(o.get("endDate"))
             if not (start and end and end > NOW):
                 continue
             percent = (o.get("discountSetting") or {}).get("discountPercentage")
-            if percent == 0 or (start <= NOW and total.get("discountPrice") == 0):
+            if percent == 0 or (original and start <= NOW
+                                and total.get("discountPrice") == 0):
                 offers.append((start, end))
         if not offers:
             continue
@@ -93,17 +109,18 @@ def from_epic():
                 + (g.get("offerMappings") or []))
         slug = next((m["pageSlug"] for m in maps if m.get("pageSlug")), None)
         slug = slug or (g.get("productSlug") or "").replace("/home", "")
-        url = (f"https://store.epicgames.com/fr/p/{slug}" if slug
+        url = (f"https://store.epicgames.com/fr/p/{slug}" if slug and slug != "[]"
                else "https://store.epicgames.com/fr/free-games")
         images = {i.get("type"): i.get("url") for i in g.get("keyImages") or []}
         image = (images.get("OfferImageWide") or images.get("DieselStoreFrontWide")
                  or images.get("Thumbnail") or next(iter(images.values()), ""))
-        price = (total.get("fmtPrice") or {}).get("originalPrice") or ""
+        price = ((total.get("fmtPrice") or {}).get("originalPrice") or ""
+                 if original else "")
         summary = clean(g.get("description"))
         if len(summary) < 30:
             summary = ""
         out.append(game("Epic", g["title"], "Epic", url, image, price, start, end,
-                        summary, "fr"))
+                        summary))
     return out
 
 
@@ -111,11 +128,13 @@ def from_steam():
     out = []
     page = get_json(STEAM)["results_html"]
     rows = re.findall(r"<a\b[^>]*search_result_row.*?</a>", page, re.S)
-    DIAG["Steam"] = {"html": len(page), "rows": len(rows)}
+    DIAG["Steam"] = {"html": len(page), "rows": len(rows), "ignored": []}
     for row in rows:
         app = re.search(r'data-ds-appid="(\d+)', row)
         title = re.search(r'<span class="title">(.*?)</span>', row, re.S)
         if not app or not title or not re.search(r'data-discount="100"|>-100%<', row):
+            if len(DIAG["Steam"]["ignored"]) < 3:
+                DIAG["Steam"]["ignored"].append(row[:2500])
             continue
         price = re.search(r'discount_original_price">(.*?)<', row, re.S)
         image = re.search(r'<img[^>]*src="([^"]+)', row)
@@ -148,12 +167,12 @@ def from_gamerpower():
         price = "" if worth in ("N/A", "$0.00") else worth
         out.append(game("GamerPower", title, store, url,
                         g.get("image") or g.get("thumbnail") or "", price, None, end,
-                        clean(g.get("description")), "en", mobile))
+                        clean(g.get("description")), mobile))
     return out
 
 
 def steam_summary(g):
-    """Résumé français de la fiche Steam portant exactement le même titre."""
+    """Résumé de la fiche Steam portant exactement le même titre."""
     app = re.search(r"steampowered\.com/app/(\d+)", g["url"])
     app = app[1] if app else None
     if not app:
@@ -171,7 +190,7 @@ def steam_summary(g):
 
 def add_summaries(games, old):
     known = {norm(g["title"]): g["summary"] for g in old
-             if g.get("summary") and g.get("summary_lang") == "fr"}
+             if g.get("summary") and language(g["summary"]) == "fr"}
     failures = 0
     for g in games:
         if g.get("summary") and g.get("summary_lang") == "fr":
@@ -186,7 +205,7 @@ def add_summaries(games, old):
                 failures += 1
             time.sleep(0.5)
         if text:
-            g["summary"], g["summary_lang"] = text, "fr"
+            g["summary"], g["summary_lang"] = text, language(text)
 
 
 def main():

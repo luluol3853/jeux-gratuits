@@ -1,0 +1,38 @@
+name: Mise à jour des jeux
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [update.py, .github/workflows/update.yml]
+  schedule:
+    - cron: "17 */3 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collecter les offres
+        run: python update.py
+      - name: Publier les données
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Mise à jour des offres"
+          git pull --rebase origin main
+          git push

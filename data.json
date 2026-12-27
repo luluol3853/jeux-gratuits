@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:14:02.508962+00:00",
+ "updated": "2026-12-27T17:22:35.289293+00:00",
  "errors": [],
  "counts": {
   "Epic": 2,
@@ -11,7 +11,7 @@
  "diag": {
   "Epic": [
    {
-    "title": "Mystery Game 12 - Holiday Sale 2026",
+    "title": "Monument Valley 3",
     "type": "OTHERS",
     "original": 0,
     "discount": 0,
@@ -24,14 +24,14 @@
     ]
    },
    {
-    "title": "UNBEATABLE",
+    "title": "Mystery Game 13 - Holiday Sale 2026",
     "type": "OTHERS",
     "original": 0,
     "discount": 0,
     "offers": [
      [
-      "2026-12-26T16:00:00.000Z",
-      "2026-12-27T16:00:00.000Z",
+      "2026-12-28T16:00:00.000Z",
+      "2026-12-29T16:00:00.000Z",
       0
      ]
     ]
@@ -53,8 +53,7 @@
   }
  },
  "translations": {
-  "fr-v2|d8936243fb53726648cbf8efb40602a9cf90a3d80fdaa7f9849e7522ef6ff5a0": "Jeu mystère 12 - Promotions des fêtes 2026",
-  "steam|UNBEATABLE": "UNBEATABLE est un jeu de rythme dans lequel la musique est illégale et dans lequel vous commettez des crimes. Suivez l'histoire de Mélodie et de son groupe en cavale dans une expérience narrative haute en couleur et alimentée par un gameplay d'arcade rythmique sans faille.",
+  "steam|Monument Valley 3": "Embarquez pour une aventure qui change le monde dans Monument Valley 3. Guidez Noor dans sa quête à travers une série d’illusions stupéfiantes et d’énigmes atmosphériques. Parviendrez-vous à percer les secrets de ce monde mystérieux et à découvrir la signification de la Lumière sacrée ?",
   "fr-v2|c60fcd85c26347d72c174b3b1a954c060318e33f0351f6f8cb0dd162c0514328": "Warbreeds est un jeu de stratégie dont l’objectif est de devenir le souverain de l’Empire déchu. Vainquez vos ennemis et volez leur matériel génétique pour développer les compétences et la puissance de feu de votre clan. Concevez et personnalisez votre armée grâce à un vaste éventail d’armements biotechnologiques de pointe.",
   "steam|Arcadia Fallen": "Jouez le rôle d’un/e jeune apprenti/e alchimiste qui est lié contre son gré à un esprit illégale. Soudainement entraîné dans une guerre entre l’humanité et la magie, vous et votre esprit doivent unir avec un groupe de héros improbables pour éviter leur sort malheureux.",
   "steam|Warhammer 40,000: Space Marine: Master Crafted Edition": "Warhammer 40,000: Space Marine fait son grand retour. Amélioré pour une nouvelle génération ! Découvrez des améliorations graphiques et de qualité de vie qui élèvent l'expérience Warhammer 40,000: Space Marine au niveau ultime.",
@@ -100,30 +99,29 @@
  "games": [
   {
    "source": "Epic",
-   "title": "Mystery Game 12 - Holiday Sale 2026",
+   "title": "Monument Valley 3",
+   "store": "Epic",
+   "url": "https://store.epicgames.com/fr/p/monument-valley-3-e8f642",
+   "image": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
+   "price": "$14.99",
+   "start": "2026-12-27T16:00:00+00:00",
+   "end": "2026-12-28T16:00:00+00:00",
+   "summary": "Embarquez pour une aventure qui change le monde dans Monument Valley 3. Guidez Noor dans sa quête à travers une série d’illusions stupéfiantes et d’énigmes atmosphériques. Parviendrez-vous à percer les secrets de ce monde mystérieux et à découvrir la signification de la Lumière sacrée ?",
+   "summary_lang": "fr",
+   "mobile": false,
+   "prime": false
+  },
+  {
+   "source": "Epic",
+   "title": "Mystery Game 13 - Holiday Sale 2026",
    "store": "Epic",
    "url": "https://store.epicgames.com/fr/free-games",
    "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
    "price": "",
-   "start": "2026-12-27T16:00:00+00:00",
-   "end": "2026-12-28T16:00:00+00:00",
-   "summary": "Jeu mystère 12 - Promotions des fêtes 2026",
-   "summary_lang": "fr",
-   "mobile": false,
-   "prime": false,
-   "summary_auto": true
-  },
-  {
-   "source": "Epic",
-   "title": "UNBEATABLE",
-   "store": "Epic",
-   "url": "https://store.epicgames.com/fr/p/unbeatable-e0ea49",
-   "image": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
-   "price": "$27.99",
-   "start": "2026-12-26T16:00:00+00:00",
-   "end": "2026-12-27T16:00:00+00:00",
-   "summary": "UNBEATABLE est un jeu de rythme dans lequel la musique est illégale et dans lequel vous commettez des crimes. Suivez l'histoire de Mélodie et de son groupe en cavale dans une expérience narrative haute en couleur et alimentée par un gameplay d'arcade rythmique sans faille.",
-   "summary_lang": "fr",
+   "start": "2026-12-28T16:00:00+00:00",
+   "end": "2026-12-29T16:00:00+00:00",
+   "summary": "",
+   "summary_lang": "",
    "mobile": false,
    "prime": false
   },

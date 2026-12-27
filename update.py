@@ -86,8 +86,37 @@ def game(source, title, store, url, image, price, start=None, end=None,
 def from_epic():
     out = []
     elements = get_json(EPIC)["data"]["Catalog"]["searchStore"]["elements"]
+    # Epic sometimes leaves the free-games tile's title/image as a mystery
+    # placeholder in one locale after reveal. Consult independent locales and
+    # merge only product metadata for the matching offer; retain local pricing
+    # and promotion dates from the requested FR catalog.
+    localized = {}
+    def is_mystery(item):
+        title = item.get("title") or ""
+        slug = item.get("urlSlug") or ""
+        return bool(re.search(r"\bmystery\s+game\b|jeu\s+myst[eè]re|spiel\s+geheimnis|gioco\s+misterioso|juego\s+misterioso", title, re.I)
+                    or re.search(r"mysterygame\d*", slug, re.I))
+    if any(is_mystery(item) for item in elements):
+        for locale in ("en-US", "de-DE", "es-ES", "it-IT"):
+            try:
+                url = EPIC.replace("locale=fr&", f"locale={locale}&")
+                for candidate in get_json(url)["data"]["Catalog"]["searchStore"]["elements"]:
+                    key = candidate.get("urlSlug") or candidate.get("id")
+                    localized[key] = candidate
+            except Exception as exc:
+                print(f"Epic secours {locale} : {type(exc).__name__}: {exc}")
     DIAG["Epic"] = []
     for g in elements:
+        if is_mystery(g):
+            key = g.get("urlSlug") or g.get("id")
+            alt = localized.get(key)
+            if alt and not is_mystery(alt):
+                # The offer identity/date remain those of the French response.
+                # The fields below are the actual game's public metadata.
+                for field in ("title", "description", "keyImages", "productSlug",
+                              "catalogNs", "offerMappings"):
+                    if alt.get(field):
+                        g[field] = alt[field]
         total = (g.get("price") or {}).get("totalPrice") or {}
         promos = g.get("promotions") or {}
         groups = ((promos.get("promotionalOffers") or [])
@@ -129,7 +158,9 @@ def from_epic():
         price = ((total.get("fmtPrice") or {}).get("originalPrice") or ""
                  if original else "")
         summary = clean(g.get("description"))
-        if len(summary) < 30:
+        # Keep short but genuine catalog descriptions (Epic sometimes gives
+        # only the revealed product name); discard empty/placeholder blurbs.
+        if not summary or is_mystery(g):
             summary = ""
         out.append(game("Epic", g["title"], "Epic", url, image, price, start, end,
                         summary))

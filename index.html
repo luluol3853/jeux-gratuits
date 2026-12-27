@@ -108,9 +108,10 @@ function card(g,upcoming){
   b.append(p);
   const left=endOf(g)-Date.now();
   b.append(el('div','date'+(!upcoming&&left<1728e5?' soon':''),upcoming?'À partir du '+fmt(g.start):g.end?'Jusqu’au '+fmt(g.end):'Date de fin inconnue'));
-  if(g.summary && g.summary_lang==='fr'){
+  if(g.summary){
     const s=el('p','sum',g.summary);
     if(g.summary_auto)s.prepend(el('span','lang','[Traduction automatique] '));
+    else if(g.summary_lang==='en')s.prepend(el('span','lang','[En anglais] '));
     s.onclick=()=>s.classList.toggle('open');
     b.append(s);
   }

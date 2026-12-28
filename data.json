@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-27T21:55:49.700162+00:00",
+ "updated": "2026-12-28T01:57:23.870683+00:00",
  "errors": [],
  "counts": {
   "Epic": 2,
   "Steam": 0,
-  "Amazon": 7,
+  "Amazon": 6,
   "GOG": 1,
-  "GamerPower": 35
+  "GamerPower": 36
  },
  "diag": {
   "Epic": [
@@ -55,13 +55,13 @@
  "translations": {
   "steam|Monument Valley 3": "Embarquez pour une aventure qui change le monde dans Monument Valley 3. Guidez Noor dans sa quête à travers une série d’illusions stupéfiantes et d’énigmes atmosphériques. Parviendrez-vous à percer les secrets de ce monde mystérieux et à découvrir la signification de la Lumière sacrée ?",
   "fr-v2|c60fcd85c26347d72c174b3b1a954c060318e33f0351f6f8cb0dd162c0514328": "Warbreeds est un jeu de stratégie dont l’objectif est de devenir le souverain de l’Empire déchu. Vainquez vos ennemis et volez leur matériel génétique pour développer les compétences et la puissance de feu de votre clan. Concevez et personnalisez votre armée grâce à un vaste éventail d’armements biotechnologiques de pointe.",
-  "steam|Arcadia Fallen": "Jouez le rôle d’un/e jeune apprenti/e alchimiste qui est lié contre son gré à un esprit illégale. Soudainement entraîné dans une guerre entre l’humanité et la magie, vous et votre esprit doivent unir avec un groupe de héros improbables pour éviter leur sort malheureux.",
   "steam|Warhammer 40,000: Space Marine: Master Crafted Edition": "Warhammer 40,000: Space Marine fait son grand retour. Amélioré pour une nouvelle génération ! Découvrez des améliorations graphiques et de qualité de vie qui élèvent l'expérience Warhammer 40,000: Space Marine au niveau ultime.",
   "steam|Bloodshed": "Bloodshed est un FPS Roguelite de survie ; une fusion exaltante d'éléments Roguelite et de combat d'action FPS \"Survivors-like\" aux visuels retro.",
   "steam|Abriss: Build to Destroy": "ABRISS est un jeu de destruction et de construction atmosphérique basé sur la physique.Construis des structures à partir de différentes pièces et fais-les s'écraser sur tes cibles.",
   "steam|The Coma 2B: Catacomb": "The Coma 2B: Catacomb est une aventure de survival horror. C'est la préhistoire de The Coma 2: Vicious Sisters et sert de lien narratif pour l'ensemble de la série. Vous incarnez à nouveau Youngho, le héros de The Coma 1 et vous vous aventurez une nouvelle fois dans la terrifiante dimension miroir…",
   "steam|Unrailed!": "Unrailed! est un jeu multijoueur en co-op où vous devez construire une voie de chemin de fer avec vos amis, à travers des mondes infinis générés de manière procédurale. Rencontrez les autochtones, améliorez votre train et empêchez-le de dérailler !",
   "fr-v2|111e1debd529873717704f7adf9d8761bca4a542a163dea1484a28decae9ea29": "Memoria est actuellement gratuit sur GOG, sans DRM et à conserver. Memoria est un jeu d'aventure fantastique de type « point and click » qui se déroule dans l'univers de The Dark Eye et suit deux héros séparés par 500 ans.",
+  "fr-v2|4d93d3461bbb458ca3efa0e1c26bc8471bf31ab1fe6a25287ae361a3940319f6": "Two Skateboards Driving Simulator est actuellement gratuit sur l’Epic Games Store. Oui, vous conduisez deux skateboards en même temps : un petit simulateur de conduite qui est exactement aussi chaotique qu’il en a l’air. Récupérez-le avant le 10 janvier 2027 et il sera vôtre pour toujours.",
   "steam|Together After Dark": "Together After Dark est une expérience de jeu d'horreur coopératif à 4 joueurs qui vous entraînera, avec vos amis, dans un voyage glaçant vers l'inconnu. Plongez dans une forêt sombre et dangereuse remplie de mystères troublants et d'énergies maléfiques.",
   "fr-v2|8b3dc8f4d4548a866663d083a976b9a47de552e5ee5a0c2f4fc0535db963b8fa": "Explorez un village maudit dès aujourd’hui ! The Seven Enchantments est disponible gratuitement sur l’Epic Games Store grâce à une offre spéciale du développeur. The Seven Enchantments est une aventure d’horreur folklorique à la première personne de Revolt Entertainment.",
   "fr-v2|585cb9270118a6f0c1fc89fb88a9967b7e853484f600d09ee45c8bffe6613512": "Hotdog Killer est exactement aussi ridicule qu’il en a l’air. Il est actuellement gratuit sur itch.io, alors profitez du jeu complet tant que la promotion dure. Un petit jeu indépendant bizarre à ajouter à la collection.",
@@ -139,20 +139,6 @@
    "mobile": false,
    "prime": true,
    "summary_auto": true
-  },
-  {
-   "source": "Amazon",
-   "title": "Arcadia Fallen",
-   "store": "Amazon",
-   "url": "https://luna.amazon.com/claims/arcadia-fallen-aga/dp/amzn1.pg.item.5e2bfe23-c415-4cce-8634-ab6aa1ed76ae?g=s&ingress=amzn&ref_=SM_ArcadiaFallen_S01_FGWP_CRWN",
-   "image": "https://m.media-amazon.com/images/I/715omrthEkL._FMwebp_.jpg",
-   "price": "",
-   "start": null,
-   "end": "2026-12-28T00:00:00+00:00",
-   "summary": "Jouez le rôle d’un/e jeune apprenti/e alchimiste qui est lié contre son gré à un esprit illégale. Soudainement entraîné dans une guerre entre l’humanité et la magie, vous et votre esprit doivent unir avec un groupe de héros improbables pour éviter leur sort malheureux.",
-   "summary_lang": "fr",
-   "mobile": false,
-   "prime": true
   },
   {
    "source": "Amazon",
@@ -234,6 +220,21 @@
    "start": null,
    "end": "2026-12-28T16:00:59+02:00",
    "summary": "Memoria est actuellement gratuit sur GOG, sans DRM et à conserver. Memoria est un jeu d'aventure fantastique de type « point and click » qui se déroule dans l'univers de The Dark Eye et suit deux héros séparés par 500 ans.",
+   "summary_lang": "fr",
+   "mobile": false,
+   "prime": false,
+   "summary_auto": true
+  },
+  {
+   "source": "GamerPower",
+   "title": "Two Skateboards Driving Simulator",
+   "store": "Epic",
+   "url": "https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6b319c067c7f1.jpg",
+   "price": "$1.79",
+   "start": null,
+   "end": "2027-01-10T23:59:00+00:00",
+   "summary": "Two Skateboards Driving Simulator est actuellement gratuit sur l’Epic Games Store. Oui, vous conduisez deux skateboards en même temps : un petit simulateur de conduite qui est exactement aussi chaotique qu’il en a l’air. Récupérez-le avant le 10 janvier 2027 et il sera vôtre pour toujours.",
    "summary_lang": "fr",
    "mobile": false,
    "prime": false,

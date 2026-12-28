@@ -1,30 +1,17 @@
 {
- "updated": "2026-12-28T09:26:28.209956+00:00",
+ "updated": "2026-12-28T19:30:52.017490+00:00",
  "errors": [],
  "counts": {
   "Epic": 2,
   "Steam": 0,
   "Amazon": 6,
-  "GOG": 1,
-  "GamerPower": 36
+  "GOG": 0,
+  "GamerPower": 35
  },
  "diag": {
   "Epic": [
    {
-    "title": "Monument Valley 3",
-    "type": "OTHERS",
-    "original": 0,
-    "discount": 0,
-    "offers": [
-     [
-      "2026-12-27T16:00:00.000Z",
-      "2026-12-28T16:00:00.000Z",
-      0
-     ]
-    ]
-   },
-   {
-    "title": "Mystery Game 13 - Holiday Sale 2026",
+    "title": "Alien: Isolation",
     "type": "OTHERS",
     "original": 0,
     "discount": 0,
@@ -32,6 +19,19 @@
      [
       "2026-12-28T16:00:00.000Z",
       "2026-12-29T16:00:00.000Z",
+      0
+     ]
+    ]
+   },
+   {
+    "title": "Mystery Game 14 - Holiday Sale 2026",
+    "type": "OTHERS",
+    "original": 0,
+    "discount": 0,
+    "offers": [
+     [
+      "2026-12-29T16:00:00.000Z",
+      "2026-12-30T16:00:00.000Z",
       0
      ]
     ]
@@ -46,21 +46,18 @@
   },
   "GOG": {
    "http": 200,
-   "giveaway": true,
-   "title": "Memoria",
-   "end": "2026-12-28T16:00:59+02:00",
-   "end_date_available": true
+   "giveaway": false,
+   "reason": "La page GOG répond mais ne publie pas de bloc giveaway actif."
   }
  },
  "translations": {
-  "steam|Monument Valley 3": "Embarquez pour une aventure qui change le monde dans Monument Valley 3. Guidez Noor dans sa quête à travers une série d’illusions stupéfiantes et d’énigmes atmosphériques. Parviendrez-vous à percer les secrets de ce monde mystérieux et à découvrir la signification de la Lumière sacrée ?",
+  "steam|Alien: Isolation": "Découvrez le vrai sens de la peur dans Alien: Isolation, un survival horror se déroulant dans une atmosphère d'épouvante et de danger constants.",
   "fr-v2|c60fcd85c26347d72c174b3b1a954c060318e33f0351f6f8cb0dd162c0514328": "Warbreeds est un jeu de stratégie dont l’objectif est de devenir le souverain de l’Empire déchu. Vainquez vos ennemis et volez leur matériel génétique pour développer les compétences et la puissance de feu de votre clan. Concevez et personnalisez votre armée grâce à un vaste éventail d’armements biotechnologiques de pointe.",
   "steam|Warhammer 40,000: Space Marine: Master Crafted Edition": "Warhammer 40,000: Space Marine fait son grand retour. Amélioré pour une nouvelle génération ! Découvrez des améliorations graphiques et de qualité de vie qui élèvent l'expérience Warhammer 40,000: Space Marine au niveau ultime.",
   "steam|Bloodshed": "Bloodshed est un FPS Roguelite de survie ; une fusion exaltante d'éléments Roguelite et de combat d'action FPS \"Survivors-like\" aux visuels retro.",
   "steam|Abriss: Build to Destroy": "ABRISS est un jeu de destruction et de construction atmosphérique basé sur la physique.Construis des structures à partir de différentes pièces et fais-les s'écraser sur tes cibles.",
   "steam|The Coma 2B: Catacomb": "The Coma 2B: Catacomb est une aventure de survival horror. C'est la préhistoire de The Coma 2: Vicious Sisters et sert de lien narratif pour l'ensemble de la série. Vous incarnez à nouveau Youngho, le héros de The Coma 1 et vous vous aventurez une nouvelle fois dans la terrifiante dimension miroir…",
   "steam|Unrailed!": "Unrailed! est un jeu multijoueur en co-op où vous devez construire une voie de chemin de fer avec vos amis, à travers des mondes infinis générés de manière procédurale. Rencontrez les autochtones, améliorez votre train et empêchez-le de dérailler !",
-  "fr-v2|111e1debd529873717704f7adf9d8761bca4a542a163dea1484a28decae9ea29": "Memoria est actuellement gratuit sur GOG, sans DRM et à conserver. Memoria est un jeu d'aventure fantastique de type « point and click » qui se déroule dans l'univers de The Dark Eye et suit deux héros séparés par 500 ans.",
   "fr-v2|4d93d3461bbb458ca3efa0e1c26bc8471bf31ab1fe6a25287ae361a3940319f6": "Two Skateboards Driving Simulator est actuellement gratuit sur l’Epic Games Store. Oui, vous conduisez deux skateboards en même temps : un petit simulateur de conduite qui est exactement aussi chaotique qu’il en a l’air. Récupérez-le avant le 10 janvier 2027 et il sera vôtre pour toujours.",
   "steam|Together After Dark": "Together After Dark est une expérience de jeu d'horreur coopératif à 4 joueurs qui vous entraînera, avec vos amis, dans un voyage glaçant vers l'inconnu. Plongez dans une forêt sombre et dangereuse remplie de mystères troublants et d'énergies maléfiques.",
   "fr-v2|8b3dc8f4d4548a866663d083a976b9a47de552e5ee5a0c2f4fc0535db963b8fa": "Explorez un village maudit dès aujourd’hui ! The Seven Enchantments est disponible gratuitement sur l’Epic Games Store grâce à une offre spéciale du développeur. The Seven Enchantments est une aventure d’horreur folklorique à la première personne de Revolt Entertainment.",
@@ -99,27 +96,27 @@
  "games": [
   {
    "source": "Epic",
-   "title": "Monument Valley 3",
+   "title": "Alien: Isolation",
    "store": "Epic",
-   "url": "https://store.epicgames.com/fr/p/monument-valley-3-e8f642",
-   "image": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
-   "price": "$14.99",
-   "start": "2026-12-27T16:00:00+00:00",
-   "end": "2026-12-28T16:00:00+00:00",
-   "summary": "Embarquez pour une aventure qui change le monde dans Monument Valley 3. Guidez Noor dans sa quête à travers une série d’illusions stupéfiantes et d’énigmes atmosphériques. Parviendrez-vous à percer les secrets de ce monde mystérieux et à découvrir la signification de la Lumière sacrée ?",
+   "url": "https://store.epicgames.com/fr/p/alien-isolation",
+   "image": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
+   "price": "$39.99",
+   "start": "2026-12-28T16:00:00+00:00",
+   "end": "2026-12-29T16:00:00+00:00",
+   "summary": "Découvrez le vrai sens de la peur dans Alien: Isolation, un survival horror se déroulant dans une atmosphère d'épouvante et de danger constants.",
    "summary_lang": "fr",
    "mobile": false,
    "prime": false
   },
   {
    "source": "Epic",
-   "title": "Mystery Game 13 - Holiday Sale 2026",
+   "title": "Mystery Game 14 - Holiday Sale 2026",
    "store": "Epic",
    "url": "https://store.epicgames.com/fr/free-games",
    "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
    "price": "",
-   "start": "2026-12-28T16:00:00+00:00",
-   "end": "2026-12-29T16:00:00+00:00",
+   "start": "2026-12-29T16:00:00+00:00",
+   "end": "2026-12-30T16:00:00+00:00",
    "summary": "",
    "summary_lang": "",
    "mobile": false,
@@ -209,21 +206,6 @@
    "summary_lang": "fr",
    "mobile": false,
    "prime": true
-  },
-  {
-   "source": "GOG",
-   "title": "Memoria",
-   "store": "GOG",
-   "url": "https://www.gog.com/en/game/memoria",
-   "image": "https://images.gog-statics.com/8cd8ee0340dc6ef06126ad97dadeb91206fde33fadc1371f26fe917c1e76d3e3.png",
-   "price": "$19.99",
-   "start": null,
-   "end": "2026-12-28T16:00:59+02:00",
-   "summary": "Memoria est actuellement gratuit sur GOG, sans DRM et à conserver. Memoria est un jeu d'aventure fantastique de type « point and click » qui se déroule dans l'univers de The Dark Eye et suit deux héros séparés par 500 ans.",
-   "summary_lang": "fr",
-   "mobile": false,
-   "prime": false,
-   "summary_auto": true
   },
   {
    "source": "GamerPower",

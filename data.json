@@ -1,30 +1,17 @@
 {
- "updated": "2026-12-29T12:03:26.551337+00:00",
+ "updated": "2026-12-29T19:51:09.591671+00:00",
  "errors": [],
  "counts": {
   "Epic": 2,
   "Steam": 0,
-  "Amazon": 6,
+  "Amazon": 7,
   "GOG": 0,
   "GamerPower": 35
  },
  "diag": {
   "Epic": [
    {
-    "title": "Alien: Isolation",
-    "type": "OTHERS",
-    "original": 0,
-    "discount": 0,
-    "offers": [
-     [
-      "2026-12-28T16:00:00.000Z",
-      "2026-12-29T16:00:00.000Z",
-      0
-     ]
-    ]
-   },
-   {
-    "title": "Mystery Game 14 - Holiday Sale 2026",
+    "title": "The Survivalists",
     "type": "OTHERS",
     "original": 0,
     "discount": 0,
@@ -35,13 +22,26 @@
       0
      ]
     ]
+   },
+   {
+    "title": "Mystery Game 15 - Holiday Sale 2026",
+    "type": "OTHERS",
+    "original": 0,
+    "discount": 0,
+    "offers": [
+     [
+      "2026-12-30T16:00:00.000Z",
+      "2026-12-31T16:00:00.000Z",
+      0
+     ]
+    ]
    }
   ],
   "Steam": {
    "html": 2556,
    "rows": 1,
    "ignored": [
-    "<a href=\"https://store.steampowered.com/app/24010/Train_Simulator_Classic/?snr=1_7_7_2300_150_1\"\n\t\t\t data-ds-appid=\"24010\" data-ds-itemkey=\"App_24010\" data-ds-tagids=\"[599,1616,4182,1644,4175,1654,597]\" data-ds-crtrids=\"[32976291,44272646]\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:24010,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" class=\"search_result_row ds_collapse_flag \"\n\t\t   data-search-page=\"1\" data-gpnav=\"item\"\n\t\t   data-ds-steam-deck-compat-handled=\"true\">\n            <div class=\"search_capsule\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/8f8ee9925d0a635d72961567338768ab41aa0896/capsule_231x87.jpg?t=1797530043\" ></div>\n            <div class=\"responsive_search_name_combined\">\n                <div class=\"search_name ellipsis\">\n                    <span class=\"title\">Train Simulator Classic</span>\n                </div>\n\t\t\t\t<div class=\"search_platforms\">\n\t\t\t\t\t<span class=\"platform_img win\"></span>\t\t\t\t</div>\n                <div class=\"search_released responsive_secondrow\">\n                    17 sept. 2015                </div>\n                <div class=\"search_reviewscore responsive_secondrow\">\n                                            <span class=\"search_review_summary positive\" data-tooltip-html=\"plutôt positives&lt;br&gt;72 % des 921 évaluations des utilisateurs et utilisatrices pour ce jeu sont positives.&lt;br&gt;&lt;br&gt;Le score d'évaluation de ce produit est calculé à partir des évaluations rédigées dans votre langue, en fonction de vos préférences.\"></span>\n                                    </div>\n\n\n                <div class=\"search_price_discount_combined responsive_secondrow\" data-price-final=\"599\">\n                    <div class=\"search_discount_and_price responsive_secondrow\">\n                        <div class=\"discount_block search_discount_block\" data-price-final=\"599\" data-bundlediscount=\"0\" data-discount=\"80\"><div class=\"discount_pct\" aria-hidden=\"true\" data-tooltip-text=\"Remise à durée limitée par rapport au prix normal\">-80%</div><div class=\"discount_prices\" aria-hidden=\"true\"><div class=\"discount_original_price\">29,99€</div><div class=\"discount_final_price\">5,99€</div></div><span class=\"discount_aria_label\">80 % de réduction. Prix habituel : 29,99€. Après remise : 5,99€</span></div>                    </div>\n                </div>\n            </div>\n\n        </a>"
+    "<a href=\"https://store.steampowered.com/app/24010/Train_Simulator_Classic/?snr=1_7_7_2300_150_1\"\n\t\t\t data-ds-appid=\"24010\" data-ds-itemkey=\"App_24010\" data-ds-tagids=\"[599,1616,4182,1644,4175,1654,597]\" data-ds-crtrids=\"[32976291,44272646]\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:24010,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" class=\"search_result_row ds_collapse_flag \"\n\t\t   data-search-page=\"1\" data-gpnav=\"item\"\n\t\t   data-ds-steam-deck-compat-handled=\"true\">\n            <div class=\"search_capsule\"><img src=\"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/24010/8f8ee9925d0a635d72961567338768ab41aa0896/capsule_231x87.jpg?t=1797530043\" ></div>\n            <div class=\"responsive_search_name_combined\">\n                <div class=\"search_name ellipsis\">\n                    <span class=\"title\">Train Simulator Classic</span>\n                </div>\n\t\t\t\t<div class=\"search_platforms\">\n\t\t\t\t\t<span class=\"platform_img win\"></span>\t\t\t\t</div>\n                <div class=\"search_released responsive_secondrow\">\n                    17 sept. 2015                </div>\n                <div class=\"search_reviewscore responsive_secondrow\">\n                                            <span class=\"search_review_summary positive\" data-tooltip-html=\"plutôt positives&lt;br&gt;72 % des 921 évaluations des utilisateurs et utilisatrices pour ce jeu sont positives.&lt;br&gt;&lt;br&gt;Le score d'évaluation de ce produit est calculé à partir des évaluations rédigées dans votre langue, en fonction de vos préférences.\"></span>\n                                    </div>\n\n\n                <div class=\"search_price_discount_combined responsive_secondrow\" data-price-final=\"599\">\n                    <div class=\"search_discount_and_price responsive_secondrow\">\n                        <div class=\"discount_block search_discount_block\" data-price-final=\"599\" data-bundlediscount=\"0\" data-discount=\"80\"><div class=\"discount_pct\" aria-hidden=\"true\" data-tooltip-text=\"Remise à durée limitée par rapport au prix normal\">-80%</div><div class=\"discount_prices\" aria-hidden=\"true\"><div class=\"discount_original_price\">29,99€</div><div class=\"discount_final_price\">5,99€</div></div><span class=\"discount_aria_label\">80 % de réduction. Prix habituel : 29,99€. Après remise : 5,99€</span></div>                    </div>\n                </div>\n            </div>\n\n        </a>"
    ]
   },
   "GOG": {
@@ -51,7 +51,7 @@
   }
  },
  "translations": {
-  "steam|Alien: Isolation": "Découvrez le vrai sens de la peur dans Alien: Isolation, un survival horror se déroulant dans une atmosphère d'épouvante et de danger constants.",
+  "steam|The Survivalists": "Un monde vivant et riche en surprises, secrets et dangers vous attend dans The Survivalists, un jeu d'aventure et de survie non-linéaire dans l'univers de The Escapists. Explorez, construisez et dressez même des singes dans un unique but : survivre. Parviendrez-vous à devenir un Survivalist ?",
   "fr-v2|c60fcd85c26347d72c174b3b1a954c060318e33f0351f6f8cb0dd162c0514328": "Warbreeds est un jeu de stratégie dont l’objectif est de devenir le souverain de l’Empire déchu. Vainquez vos ennemis et volez leur matériel génétique pour développer les compétences et la puissance de feu de votre clan. Concevez et personnalisez votre armée grâce à un vaste éventail d’armements biotechnologiques de pointe.",
   "steam|Warhammer 40,000: Space Marine: Master Crafted Edition": "Warhammer 40,000: Space Marine fait son grand retour. Amélioré pour une nouvelle génération ! Découvrez des améliorations graphiques et de qualité de vie qui élèvent l'expérience Warhammer 40,000: Space Marine au niveau ultime.",
   "steam|Bloodshed": "Bloodshed est un FPS Roguelite de survie ; une fusion exaltante d'éléments Roguelite et de combat d'action FPS \"Survivors-like\" aux visuels retro.",
@@ -96,27 +96,27 @@
  "games": [
   {
    "source": "Epic",
-   "title": "Alien: Isolation",
+   "title": "The Survivalists",
    "store": "Epic",
-   "url": "https://store.epicgames.com/fr/p/alien-isolation",
-   "image": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
-   "price": "$39.99",
-   "start": "2026-12-28T16:00:00+00:00",
-   "end": "2026-12-29T16:00:00+00:00",
-   "summary": "Découvrez le vrai sens de la peur dans Alien: Isolation, un survival horror se déroulant dans une atmosphère d'épouvante et de danger constants.",
+   "url": "https://store.epicgames.com/fr/p/the-survivalists-a43bfc",
+   "image": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
+   "price": "$24.99",
+   "start": "2026-12-29T16:00:00+00:00",
+   "end": "2026-12-30T16:00:00+00:00",
+   "summary": "Un monde vivant et riche en surprises, secrets et dangers vous attend dans The Survivalists, un jeu d'aventure et de survie non-linéaire dans l'univers de The Escapists. Explorez, construisez et dressez même des singes dans un unique but : survivre. Parviendrez-vous à devenir un Survivalist ?",
    "summary_lang": "fr",
    "mobile": false,
    "prime": false
   },
   {
    "source": "Epic",
-   "title": "Mystery Game 14 - Holiday Sale 2026",
+   "title": "Mystery Game 15 - Holiday Sale 2026",
    "store": "Epic",
    "url": "https://store.epicgames.com/fr/free-games",
    "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
    "price": "",
-   "start": "2026-12-29T16:00:00+00:00",
-   "end": "2026-12-30T16:00:00+00:00",
+   "start": "2026-12-30T16:00:00+00:00",
+   "end": "2026-12-31T16:00:00+00:00",
    "summary": "",
    "summary_lang": "",
    "mobile": false,
@@ -204,6 +204,20 @@
    "end": "2027-01-25T00:00:00+00:00",
    "summary": "Unrailed! est un jeu multijoueur en co-op où vous devez construire une voie de chemin de fer avec vos amis, à travers des mondes infinis générés de manière procédurale. Rencontrez les autochtones, améliorez votre train et empêchez-le de dérailler !",
    "summary_lang": "fr",
+   "mobile": false,
+   "prime": true
+  },
+  {
+   "source": "Amazon",
+   "title": "Construction Simulator 3",
+   "store": "Amazon",
+   "url": "https://luna.amazon.com/claims/construction-simulator-3-gog/dp/amzn1.pg.item.565cd1f5-0c9e-4c0a-94bc-24e6992e2cb9?g=s&ingress=amzn&ref_=SM_ConstructionSimulator3_S01_FGWP_CRWN",
+   "image": "https://m.media-amazon.com/images/I/61+LpQgABjL._FMwebp_.jpg",
+   "price": "",
+   "start": null,
+   "end": "2027-02-01T00:00:00+00:00",
+   "summary": "",
+   "summary_lang": "",
    "mobile": false,
    "prime": true
   },

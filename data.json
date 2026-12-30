@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T19:51:09.591671+00:00",
+ "updated": "2026-12-30T01:13:53.478533+00:00",
  "errors": [],
  "counts": {
   "Epic": 2,
   "Steam": 0,
   "Amazon": 7,
   "GOG": 0,
-  "GamerPower": 35
+  "GamerPower": 34
  },
  "diag": {
   "Epic": [
@@ -60,7 +60,6 @@
   "steam|Unrailed!": "Unrailed! est un jeu multijoueur en co-op où vous devez construire une voie de chemin de fer avec vos amis, à travers des mondes infinis générés de manière procédurale. Rencontrez les autochtones, améliorez votre train et empêchez-le de dérailler !",
   "fr-v2|4d93d3461bbb458ca3efa0e1c26bc8471bf31ab1fe6a25287ae361a3940319f6": "Two Skateboards Driving Simulator est actuellement gratuit sur l’Epic Games Store. Oui, vous conduisez deux skateboards en même temps : un petit simulateur de conduite qui est exactement aussi chaotique qu’il en a l’air. Récupérez-le avant le 10 janvier 2027 et il sera vôtre pour toujours.",
   "steam|Together After Dark": "Together After Dark est une expérience de jeu d'horreur coopératif à 4 joueurs qui vous entraînera, avec vos amis, dans un voyage glaçant vers l'inconnu. Plongez dans une forêt sombre et dangereuse remplie de mystères troublants et d'énergies maléfiques.",
-  "fr-v2|8b3dc8f4d4548a866663d083a976b9a47de552e5ee5a0c2f4fc0535db963b8fa": "Explorez un village maudit dès aujourd’hui ! The Seven Enchantments est disponible gratuitement sur l’Epic Games Store grâce à une offre spéciale du développeur. The Seven Enchantments est une aventure d’horreur folklorique à la première personne de Revolt Entertainment.",
   "fr-v2|585cb9270118a6f0c1fc89fb88a9967b7e853484f600d09ee45c8bffe6613512": "Hotdog Killer est exactement aussi ridicule qu’il en a l’air. Il est actuellement gratuit sur itch.io, alors profitez du jeu complet tant que la promotion dure. Un petit jeu indépendant bizarre à ajouter à la collection.",
   "fr-v2|c3d27b8e8da616087ea4f3b69c6d8abc1fcd3778ab85c8892afd607d265f7211": "Labyrinthine Dreams est un jeu d'aventure et de réflexion qui se déroule dans les rêves et les cauchemars de Beth. Il est gratuit sur itch.io pendant les soldes d’hiver. Parcourez les labyrinthes et découvrez ce qui la hante.",
   "fr-v2|5c881e39819b7b9f18092150027ae42e0e06877d8b761ef4a75f452397cb183c": "What Happened to Squad 7 est un court jeu indépendant d’horreur et de mystère qui raconte l’histoire d’une équipe qui a disparu. Il est gratuit sur itch.io pendant les soldes d’hiver. Découvrez ce qui leur est arrivé — si vous l’osez.",
@@ -249,21 +248,6 @@
    "summary_lang": "fr",
    "mobile": false,
    "prime": false
-  },
-  {
-   "source": "GamerPower",
-   "title": "The Seven Enchantments",
-   "store": "Epic",
-   "url": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway",
-   "image": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
-   "price": "$9.99",
-   "start": null,
-   "end": "2026-12-29T23:59:00+00:00",
-   "summary": "Explorez un village maudit dès aujourd’hui ! The Seven Enchantments est disponible gratuitement sur l’Epic Games Store grâce à une offre spéciale du développeur. The Seven Enchantments est une aventure d’horreur folklorique à la première personne de Revolt Entertainment.",
-   "summary_lang": "fr",
-   "mobile": false,
-   "prime": false,
-   "summary_auto": true
   },
   {
    "source": "GamerPower",

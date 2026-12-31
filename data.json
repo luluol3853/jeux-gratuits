@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T11:58:11.160791+00:00",
+ "updated": "2026-12-31T17:13:35.344613+00:00",
  "errors": [],
  "counts": {
-  "Epic": 2,
+  "Epic": 1,
   "Steam": 0,
   "Amazon": 7,
   "GOG": 1,
@@ -11,7 +11,7 @@
  "diag": {
   "Epic": [
    {
-    "title": "Mystery Game 16 - Holiday Sale 2026",
+    "title": "PAYDAY 3",
     "type": "OTHERS",
     "original": 0,
     "discount": 0,
@@ -22,26 +22,13 @@
       0
      ]
     ]
-   },
-   {
-    "title": "Another Crab's Treasure",
-    "type": "OTHERS",
-    "original": 0,
-    "discount": 0,
-    "offers": [
-     [
-      "2026-12-30T16:00:00.000Z",
-      "2026-12-31T16:00:00.000Z",
-      0
-     ]
-    ]
    }
   ],
   "Steam": {
    "html": 2556,
    "rows": 1,
    "ignored": [
-    "<a href=\"https://store.steampowered.com/app/24010/Train_Simulator_Classic/?snr=1_7_7_2300_150_1\"\n\t\t\t data-ds-appid=\"24010\" data-ds-itemkey=\"App_24010\" data-ds-tagids=\"[599,1616,4182,1644,4175,1654,597]\" data-ds-crtrids=\"[32976291,44272646]\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:24010,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" class=\"search_result_row ds_collapse_flag \"\n\t\t   data-search-page=\"1\" data-gpnav=\"item\"\n\t\t   data-ds-steam-deck-compat-handled=\"true\">\n            <div class=\"search_capsule\"><img src=\"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/24010/8f8ee9925d0a635d72961567338768ab41aa0896/capsule_231x87.jpg?t=1797530043\" ></div>\n            <div class=\"responsive_search_name_combined\">\n                <div class=\"search_name ellipsis\">\n                    <span class=\"title\">Train Simulator Classic</span>\n                </div>\n\t\t\t\t<div class=\"search_platforms\">\n\t\t\t\t\t<span class=\"platform_img win\"></span>\t\t\t\t</div>\n                <div class=\"search_released responsive_secondrow\">\n                    17 sept. 2015                </div>\n                <div class=\"search_reviewscore responsive_secondrow\">\n                                            <span class=\"search_review_summary positive\" data-tooltip-html=\"plutôt positives&lt;br&gt;72 % des 921 évaluations des utilisateurs et utilisatrices pour ce jeu sont positives.&lt;br&gt;&lt;br&gt;Le score d'évaluation de ce produit est calculé à partir des évaluations rédigées dans votre langue, en fonction de vos préférences.\"></span>\n                                    </div>\n\n\n                <div class=\"search_price_discount_combined responsive_secondrow\" data-price-final=\"599\">\n                    <div class=\"search_discount_and_price responsive_secondrow\">\n                        <div class=\"discount_block search_discount_block\" data-price-final=\"599\" data-bundlediscount=\"0\" data-discount=\"80\"><div class=\"discount_pct\" aria-hidden=\"true\" data-tooltip-text=\"Remise à durée limitée par rapport au prix normal\">-80%</div><div class=\"discount_prices\" aria-hidden=\"true\"><div class=\"discount_original_price\">29,99€</div><div class=\"discount_final_price\">5,99€</div></div><span class=\"discount_aria_label\">80 % de réduction. Prix habituel : 29,99€. Après remise : 5,99€</span></div>                    </div>\n                </div>\n            </div>\n\n        </a>"
+    "<a href=\"https://store.steampowered.com/app/24010/Train_Simulator_Classic/?snr=1_7_7_2300_150_1\"\n\t\t\t data-ds-appid=\"24010\" data-ds-itemkey=\"App_24010\" data-ds-tagids=\"[599,1616,4182,1644,4175,1654,597]\" data-ds-crtrids=\"[32976291,44272646]\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:24010,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" class=\"search_result_row ds_collapse_flag \"\n\t\t   data-search-page=\"1\" data-gpnav=\"item\"\n\t\t   data-ds-steam-deck-compat-handled=\"true\">\n            <div class=\"search_capsule\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/8f8ee9925d0a635d72961567338768ab41aa0896/capsule_231x87.jpg?t=1797530043\" ></div>\n            <div class=\"responsive_search_name_combined\">\n                <div class=\"search_name ellipsis\">\n                    <span class=\"title\">Train Simulator Classic</span>\n                </div>\n\t\t\t\t<div class=\"search_platforms\">\n\t\t\t\t\t<span class=\"platform_img win\"></span>\t\t\t\t</div>\n                <div class=\"search_released responsive_secondrow\">\n                    17 sept. 2015                </div>\n                <div class=\"search_reviewscore responsive_secondrow\">\n                                            <span class=\"search_review_summary positive\" data-tooltip-html=\"plutôt positives&lt;br&gt;72 % des 922 évaluations des utilisateurs et utilisatrices pour ce jeu sont positives.&lt;br&gt;&lt;br&gt;Le score d'évaluation de ce produit est calculé à partir des évaluations rédigées dans votre langue, en fonction de vos préférences.\"></span>\n                                    </div>\n\n\n                <div class=\"search_price_discount_combined responsive_secondrow\" data-price-final=\"599\">\n                    <div class=\"search_discount_and_price responsive_secondrow\">\n                        <div class=\"discount_block search_discount_block\" data-price-final=\"599\" data-bundlediscount=\"0\" data-discount=\"80\"><div class=\"discount_pct\" aria-hidden=\"true\" data-tooltip-text=\"Remise à durée limitée par rapport au prix normal\">-80%</div><div class=\"discount_prices\" aria-hidden=\"true\"><div class=\"discount_original_price\">29,99€</div><div class=\"discount_final_price\">5,99€</div></div><span class=\"discount_aria_label\">80 % de réduction. Prix habituel : 29,99€. Après remise : 5,99€</span></div>                    </div>\n                </div>\n            </div>\n\n        </a>"
    ]
   },
   "GOG": {
@@ -53,7 +40,7 @@
   }
  },
  "translations": {
-  "steam|Another Crab's Treasure": "Dans un royaume sous-marin grouillant de vie, mais en péril, un bernard-l'ermite se lance dans une chasse au trésor épique pour récupérer son coquillage. Le deuxième jeu d'AGGRO CRAB.",
+  "steam|PAYDAY 3": "PAYDAY 3 est un FPS coopératif de 1 à 4 joueurs et le fantasme ultime du braquage, situé dans la ville la plus emblématique du monde. Disparaissez sans laisser de trace ou sous une pluie de balles. Dans tous les cas, vous repartez avec le butin.",
   "fr-v2|c60fcd85c26347d72c174b3b1a954c060318e33f0351f6f8cb0dd162c0514328": "Warbreeds est un jeu de stratégie dont l’objectif est de devenir le souverain de l’Empire déchu. Vainquez vos ennemis et volez leur matériel génétique pour développer les compétences et la puissance de feu de votre clan. Concevez et personnalisez votre armée grâce à un vaste éventail d’armements biotechnologiques de pointe.",
   "steam|Warhammer 40,000: Space Marine: Master Crafted Edition": "Warhammer 40,000: Space Marine fait son grand retour. Amélioré pour une nouvelle génération ! Découvrez des améliorations graphiques et de qualité de vie qui élèvent l'expérience Warhammer 40,000: Space Marine au niveau ultime.",
   "steam|Bloodshed": "Bloodshed est un FPS Roguelite de survie ; une fusion exaltante d'éléments Roguelite et de combat d'action FPS \"Survivors-like\" aux visuels retro.",
@@ -61,13 +48,13 @@
   "steam|The Coma 2B: Catacomb": "The Coma 2B: Catacomb est une aventure de survival horror. C'est la préhistoire de The Coma 2: Vicious Sisters et sert de lien narratif pour l'ensemble de la série. Vous incarnez à nouveau Youngho, le héros de The Coma 1 et vous vous aventurez une nouvelle fois dans la terrifiante dimension miroir…",
   "steam|Unrailed!": "Unrailed! est un jeu multijoueur en co-op où vous devez construire une voie de chemin de fer avec vos amis, à travers des mondes infinis générés de manière procédurale. Rencontrez les autochtones, améliorez votre train et empêchez-le de dérailler !",
   "steam|Anna's Quest": "Grâce à la télékinésie, son utilisation peu orthodoxe des instruments de torture, son talent d’improvisation et l’aide d’un roublard pas très net, elle trace son chemin des pics de la Montagne de verre jusqu’au fin fond d’un donjon.",
+  "steam|Mark of the Deep": "Mark of the Deep est une aventure épique sur le thème des pirates, dotée d'une narration captivante et d'un mélange palpitant d'éléments de Metroidvania et de souls-like. Lancez-vous dans ce périple, explorez les mystères d'une île maudite et retrouvez votre équipage de pirates disparu !",
   "fr-v2|4d93d3461bbb458ca3efa0e1c26bc8471bf31ab1fe6a25287ae361a3940319f6": "Two Skateboards Driving Simulator est actuellement gratuit sur l’Epic Games Store. Oui, vous conduisez deux skateboards en même temps : un petit simulateur de conduite qui est exactement aussi chaotique qu’il en a l’air. Récupérez-le avant le 10 janvier 2027 et il sera vôtre pour toujours.",
   "steam|Together After Dark": "Together After Dark est une expérience de jeu d'horreur coopératif à 4 joueurs qui vous entraînera, avec vos amis, dans un voyage glaçant vers l'inconnu. Plongez dans une forêt sombre et dangereuse remplie de mystères troublants et d'énergies maléfiques.",
   "fr-v2|585cb9270118a6f0c1fc89fb88a9967b7e853484f600d09ee45c8bffe6613512": "Hotdog Killer est exactement aussi ridicule qu’il en a l’air. Il est actuellement gratuit sur itch.io, alors profitez du jeu complet tant que la promotion dure. Un petit jeu indépendant bizarre à ajouter à la collection.",
   "fr-v2|c3d27b8e8da616087ea4f3b69c6d8abc1fcd3778ab85c8892afd607d265f7211": "Labyrinthine Dreams est un jeu d'aventure et de réflexion qui se déroule dans les rêves et les cauchemars de Beth. Il est gratuit sur itch.io pendant les soldes d’hiver. Parcourez les labyrinthes et découvrez ce qui la hante.",
   "fr-v2|5c881e39819b7b9f18092150027ae42e0e06877d8b761ef4a75f452397cb183c": "What Happened to Squad 7 est un court jeu indépendant d’horreur et de mystère qui raconte l’histoire d’une équipe qui a disparu. Il est gratuit sur itch.io pendant les soldes d’hiver. Découvrez ce qui leur est arrivé — si vous l’osez.",
   "fr-v2|eff858d25a987ee0d79226fbdf3df6e51f46b9f6296909f75491b468ee2ea2b4": "Gagnez Exit Limbo: Opening gratuitement via IndieGala ! Exit Limbo: Opening est un beat ’em up rétro à défilement horizontal avec de superbes graphismes ! Découvrez-le !",
-  "fr-v2|fbc31a988c013d8494e576eabd3626319ff1e5ed7276cdd9e3186ab2bbb2d0af": "Calico est un jeu de simulation de vie quotidienne convivial qui consiste à reconstruire un café à chats. Il est gratuit sur l’application mobile Epic Games Store cette semaine, alors profitez-en avant la fin de l’offre. Décorez le café, remplissez-le d’animaux adorables et aidez les habitants de la ville à satisfaire leurs demandes.",
   "steam|NIGHTBELL": "Nightbell est un jeu d’horreur à la première personne, se déroulant la veille de Noël du point de vue d’un garçon resté à la maison avec sa mère.",
   "steam|Dire Echo": "Dire Echo est un walking simulator d’horreur psychologique qui plonge les joueurs dans l’atmosphère étrange et oppressante de l’espace profond abandonné.",
   "fr-v2|c62e7d2aae76520382be480faaa9b226d1b16cefe51b218cdd46039f67f8b1a3": "Prêt pour une petite promenade ? Obtenez Liminal Lane gratuitement sur itch.io jusqu’au 1er janvier. Liminal Lane est un très court simulateur de marche à la première personne en 3D.",
@@ -97,28 +84,14 @@
  "games": [
   {
    "source": "Epic",
-   "title": "Mystery Game 16 - Holiday Sale 2026",
+   "title": "PAYDAY 3",
    "store": "Epic",
-   "url": "https://store.epicgames.com/fr/free-games",
-   "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-   "price": "",
+   "url": "https://store.epicgames.com/fr/p/payday-3",
+   "image": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg",
+   "price": "$29.99",
    "start": "2026-12-31T16:00:00+00:00",
    "end": "2027-01-07T16:00:00+00:00",
-   "summary": "",
-   "summary_lang": "",
-   "mobile": false,
-   "prime": false
-  },
-  {
-   "source": "Epic",
-   "title": "Another Crab's Treasure",
-   "store": "Epic",
-   "url": "https://store.epicgames.com/fr/p/another-crabs-treasure-643c46",
-   "image": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
-   "price": "$29.99",
-   "start": "2026-12-30T16:00:00+00:00",
-   "end": "2026-12-31T16:00:00+00:00",
-   "summary": "Dans un royaume sous-marin grouillant de vie, mais en péril, un bernard-l'ermite se lance dans une chasse au trésor épique pour récupérer son coquillage. Le deuxième jeu d'AGGRO CRAB.",
+   "summary": "PAYDAY 3 est un FPS coopératif de 1 à 4 joueurs et le fantasme ultime du braquage, situé dans la ville la plus emblématique du monde. Disparaissez sans laisser de trace ou sous une pluie de balles. Dans tous les cas, vous repartez avec le butin.",
    "summary_lang": "fr",
    "mobile": false,
    "prime": false
@@ -238,6 +211,20 @@
   },
   {
    "source": "GamerPower",
+   "title": "Mark of the Deep",
+   "store": "Epic",
+   "url": "https://www.gamerpower.com/open/mark-of-the-deep-mobile-epic-games-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6b3683c6f3c55.jpg",
+   "price": "$19.99",
+   "start": null,
+   "end": "2027-01-07T23:59:00+00:00",
+   "summary": "Mark of the Deep est une aventure épique sur le thème des pirates, dotée d'une narration captivante et d'un mélange palpitant d'éléments de Metroidvania et de souls-like. Lancez-vous dans ce périple, explorez les mystères d'une île maudite et retrouvez votre équipage de pirates disparu !",
+   "summary_lang": "fr",
+   "mobile": true,
+   "prime": false
+  },
+  {
+   "source": "GamerPower",
    "title": "Two Skateboards Driving Simulator",
    "store": "Epic",
    "url": "https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway",
@@ -322,21 +309,6 @@
    "summary": "Gagnez Exit Limbo: Opening gratuitement via IndieGala ! Exit Limbo: Opening est un beat ’em up rétro à défilement horizontal avec de superbes graphismes ! Découvrez-le !",
    "summary_lang": "fr",
    "mobile": false,
-   "prime": false,
-   "summary_auto": true
-  },
-  {
-   "source": "GamerPower",
-   "title": "Calico",
-   "store": "Epic",
-   "url": "https://www.gamerpower.com/open/calico-mobile-giveaway",
-   "image": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg",
-   "price": "$11.99",
-   "start": null,
-   "end": "2026-12-31T23:59:00+00:00",
-   "summary": "Calico est un jeu de simulation de vie quotidienne convivial qui consiste à reconstruire un café à chats. Il est gratuit sur l’application mobile Epic Games Store cette semaine, alors profitez-en avant la fin de l’offre. Décorez le café, remplissez-le d’animaux adorables et aidez les habitants de la ville à satisfaire leurs demandes.",
-   "summary_lang": "fr",
-   "mobile": true,
    "prime": false,
    "summary_auto": true
   },

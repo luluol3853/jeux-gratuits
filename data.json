@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30T22:40:37.063869+00:00",
+ "updated": "2026-12-31T03:27:40.447878+00:00",
  "errors": [],
  "counts": {
   "Epic": 2,
   "Steam": 0,
   "Amazon": 7,
   "GOG": 1,
-  "GamerPower": 35
+  "GamerPower": 34
  },
  "diag": {
   "Epic": [
@@ -89,7 +89,6 @@
   "steam|Last Room": "Plongez dans le monde des énigmes sombres et des mystères anciens. Résolvez des énigmes, explorez des pièces sombres et résolvez des secrets pour survivre dans cet endroit effrayant et mystérieux. Où chacune de vos décisions compte.",
   "steam|Best Plumber": "Aider le jeune plombier retenir l'eau dans la bonne direction aussi vite que vous le pouvez.",
   "fr-v2|4b00ded3b1d6f73edab9c67d72a70a3ce021a26021308d35df05d253e1d6768b": "Devenez l'agneau combattant que vous êtes destiné à être ! Battle Ram est gratuit cette semaine sur IndieGala, téléchargez-le maintenant ! Battle Ram est un jeu d'action en 2D avec des agneaux et des robots combattants.",
-  "steam|Dwarven Realms": "Affrontez des hordes colossales et déchaînez des pouvoirs qui noient l'écran sous le chaos. Plongez dans la plus forte densité d'ennemis de tous les ARPG 3D et massacrez-les tous. Pouvoirs épiques, builds sur mesure et possibilités infinies dans un ARPG survolté.",
   "fr-v2|3bc5c6d4a70c000e8d2518c29cb90d9d3746c58ca620bcd8158d8801a9ba77dc": "Téléchargez Sleep Demon gratuitement sur Itch.io, un jeu de simulation de marche solo indépendant sur la paralysie du sommeil.",
   "steam|GigaBash": "Établissez votre règne parmi les titans ! GigaBash est un jeu de combat multijoueur en arène avec des héros surdimensionnés inspirés des films de kaijū, des attaques spéciales dévastatrices et des environnements entièrement destructibles.",
   "fr-v2|e899d6207b8861f19816f6e0a9b4ecbd59302abdf180c9d84d21030b37e79bb8": "Prêt à revivre Sharknado ? Obtenez Sharknado VR (Rift S, Rift) gratuitement via Meta. Sharknado VR vous place au cœur de l’action. Pouvez-vous survivre aux requins volants ?",
@@ -646,20 +645,6 @@
    "mobile": false,
    "prime": false,
    "summary_auto": true
-  },
-  {
-   "source": "GamerPower",
-   "title": "Dwarven Realms",
-   "store": "Steam",
-   "url": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway",
-   "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg",
-   "price": "$9.99",
-   "start": null,
-   "end": null,
-   "summary": "Affrontez des hordes colossales et déchaînez des pouvoirs qui noient l'écran sous le chaos. Plongez dans la plus forte densité d'ennemis de tous les ARPG 3D et massacrez-les tous. Pouvoirs épiques, builds sur mesure et possibilités infinies dans un ARPG survolté.",
-   "summary_lang": "fr",
-   "mobile": false,
-   "prime": false
   },
   {
    "source": "GamerPower",

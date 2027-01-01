@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31T19:35:56.250637+00:00",
+ "updated": "2027-01-01T01:14:07.815142+00:00",
  "errors": [],
  "counts": {
   "Epic": 1,
   "Steam": 0,
   "Amazon": 7,
   "GOG": 1,
-  "GamerPower": 34
+  "GamerPower": 30
  },
  "diag": {
   "Epic": [
@@ -28,7 +28,7 @@
    "html": 2556,
    "rows": 1,
    "ignored": [
-    "<a href=\"https://store.steampowered.com/app/24010/Train_Simulator_Classic/?snr=1_7_7_2300_150_1\"\n\t\t\t data-ds-appid=\"24010\" data-ds-itemkey=\"App_24010\" data-ds-tagids=\"[599,1616,4182,1644,4175,1654,597]\" data-ds-crtrids=\"[32976291,44272646]\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:24010,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" class=\"search_result_row ds_collapse_flag \"\n\t\t   data-search-page=\"1\" data-gpnav=\"item\"\n\t\t   data-ds-steam-deck-compat-handled=\"true\">\n            <div class=\"search_capsule\"><img src=\"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/24010/8f8ee9925d0a635d72961567338768ab41aa0896/capsule_231x87.jpg?t=1797530043\" ></div>\n            <div class=\"responsive_search_name_combined\">\n                <div class=\"search_name ellipsis\">\n                    <span class=\"title\">Train Simulator Classic</span>\n                </div>\n\t\t\t\t<div class=\"search_platforms\">\n\t\t\t\t\t<span class=\"platform_img win\"></span>\t\t\t\t</div>\n                <div class=\"search_released responsive_secondrow\">\n                    17 sept. 2015                </div>\n                <div class=\"search_reviewscore responsive_secondrow\">\n                                            <span class=\"search_review_summary positive\" data-tooltip-html=\"plutôt positives&lt;br&gt;72 % des 922 évaluations des utilisateurs et utilisatrices pour ce jeu sont positives.&lt;br&gt;&lt;br&gt;Le score d'évaluation de ce produit est calculé à partir des évaluations rédigées dans votre langue, en fonction de vos préférences.\"></span>\n                                    </div>\n\n\n                <div class=\"search_price_discount_combined responsive_secondrow\" data-price-final=\"599\">\n                    <div class=\"search_discount_and_price responsive_secondrow\">\n                        <div class=\"discount_block search_discount_block\" data-price-final=\"599\" data-bundlediscount=\"0\" data-discount=\"80\"><div class=\"discount_pct\" aria-hidden=\"true\" data-tooltip-text=\"Remise à durée limitée par rapport au prix normal\">-80%</div><div class=\"discount_prices\" aria-hidden=\"true\"><div class=\"discount_original_price\">29,99€</div><div class=\"discount_final_price\">5,99€</div></div><span class=\"discount_aria_label\">80 % de réduction. Prix habituel : 29,99€. Après remise : 5,99€</span></div>                    </div>\n                </div>\n            </div>\n\n        </a>"
+    "<a href=\"https://store.steampowered.com/app/24010/Train_Simulator_Classic/?snr=1_7_7_2300_150_1\"\n\t\t\t data-ds-appid=\"24010\" data-ds-itemkey=\"App_24010\" data-ds-tagids=\"[599,1616,4182,1644,4175,1654,597]\" data-ds-crtrids=\"[32976291,44272646]\" onmouseover=\"GameHover( this, event, 'global_hover', {&quot;type&quot;:&quot;app&quot;,&quot;id&quot;:24010,&quot;public&quot;:1,&quot;v6&quot;:1} );\" onmouseout=\"HideGameHover( this, event, 'global_hover' )\" class=\"search_result_row ds_collapse_flag \"\n\t\t   data-search-page=\"1\" data-gpnav=\"item\"\n\t\t   data-ds-steam-deck-compat-handled=\"true\">\n            <div class=\"search_capsule\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/8f8ee9925d0a635d72961567338768ab41aa0896/capsule_231x87.jpg?t=1797530043\" ></div>\n            <div class=\"responsive_search_name_combined\">\n                <div class=\"search_name ellipsis\">\n                    <span class=\"title\">Train Simulator Classic</span>\n                </div>\n\t\t\t\t<div class=\"search_platforms\">\n\t\t\t\t\t<span class=\"platform_img win\"></span>\t\t\t\t</div>\n                <div class=\"search_released responsive_secondrow\">\n                    17 sept. 2015                </div>\n                <div class=\"search_reviewscore responsive_secondrow\">\n                                            <span class=\"search_review_summary positive\" data-tooltip-html=\"plutôt positives&lt;br&gt;72 % des 922 évaluations des utilisateurs et utilisatrices pour ce jeu sont positives.&lt;br&gt;&lt;br&gt;Le score d'évaluation de ce produit est calculé à partir des évaluations rédigées dans votre langue, en fonction de vos préférences.\"></span>\n                                    </div>\n\n\n                <div class=\"search_price_discount_combined responsive_secondrow\" data-price-final=\"599\">\n                    <div class=\"search_discount_and_price responsive_secondrow\">\n                        <div class=\"discount_block search_discount_block\" data-price-final=\"599\" data-bundlediscount=\"0\" data-discount=\"80\"><div class=\"discount_pct\" aria-hidden=\"true\" data-tooltip-text=\"Remise à durée limitée par rapport au prix normal\">-80%</div><div class=\"discount_prices\" aria-hidden=\"true\"><div class=\"discount_original_price\">29,99€</div><div class=\"discount_final_price\">5,99€</div></div><span class=\"discount_aria_label\">80 % de réduction. Prix habituel : 29,99€. Après remise : 5,99€</span></div>                    </div>\n                </div>\n            </div>\n\n        </a>"
    ]
   },
   "GOG": {
@@ -55,8 +55,6 @@
   "fr-v2|c3d27b8e8da616087ea4f3b69c6d8abc1fcd3778ab85c8892afd607d265f7211": "Labyrinthine Dreams est un jeu d'aventure et de réflexion qui se déroule dans les rêves et les cauchemars de Beth. Il est gratuit sur itch.io pendant les soldes d’hiver. Parcourez les labyrinthes et découvrez ce qui la hante.",
   "fr-v2|5c881e39819b7b9f18092150027ae42e0e06877d8b761ef4a75f452397cb183c": "What Happened to Squad 7 est un court jeu indépendant d’horreur et de mystère qui raconte l’histoire d’une équipe qui a disparu. Il est gratuit sur itch.io pendant les soldes d’hiver. Découvrez ce qui leur est arrivé — si vous l’osez.",
   "fr-v2|eff858d25a987ee0d79226fbdf3df6e51f46b9f6296909f75491b468ee2ea2b4": "Gagnez Exit Limbo: Opening gratuitement via IndieGala ! Exit Limbo: Opening est un beat ’em up rétro à défilement horizontal avec de superbes graphismes ! Découvrez-le !",
-  "steam|NIGHTBELL": "Nightbell est un jeu d’horreur à la première personne, se déroulant la veille de Noël du point de vue d’un garçon resté à la maison avec sa mère.",
-  "steam|Dire Echo": "Dire Echo est un walking simulator d’horreur psychologique qui plonge les joueurs dans l’atmosphère étrange et oppressante de l’espace profond abandonné.",
   "fr-v2|c62e7d2aae76520382be480faaa9b226d1b16cefe51b218cdd46039f67f8b1a3": "Prêt pour une petite promenade ? Obtenez Liminal Lane gratuitement sur itch.io jusqu’au 1er janvier. Liminal Lane est un très court simulateur de marche à la première personne en 3D.",
   "fr-v2|977413371802062ebf3ab2c7d62324422c735f5eff9e55101dbc17b229a2a933": "Easy as Pi est un petit jeu de réflexion sur... pi, bien sûr. Il est gratuit sur itch.io pendant les soldes d’hiver, au lieu de 3,14 $ ; bien sûr, c’est logique. Un jeu court et amusant à ajouter à votre bibliothèque.",
   "fr-v2|45da82156ccd1593b5d4442c211592dfa83e8b05a0ae2a184723554d5b24cf93": "Téléchargez Assassin at Crimson Keep gratuitement via itch.io ! Assassin at Crimson Keep est un court roman visuel se déroulant dans un monde sombre ! Découvrez-le !",
@@ -65,11 +63,9 @@
   "fr-v2|b0c2fab08e0952e3cac44f1b557ce67c0d13bf77c6f4f720dd9fb6175fda03a0": "Vous aimez les espaces liminaux ? Vous pouvez télécharger The Lost Painter gratuitement sur itch.io. Il s’agit d’un jeu de simulation de marche atmosphérique à la première personne et en solo.",
   "fr-v2|e15f4ececd5aab20b0c324b0f8158ee3f0c9eaec63fbefba19ee9333ea63456e": "Il est temps de riposter contre les taupes ! Téléchargez Maze Burrow gratuitement sur itch.io. Maze Burrow est un jeu de réflexion indépendant inspiré de Sokoban, qui consiste à pousser et à tirer des blocs.",
   "fr-v2|82b2d622bbce71a0b0228e1aaf44e1617a7bc35776ff4a9b1f76bf38008bc895": "Certaines livraisons sont plus lourdes que d’autres. Courier of the Dead est un jeu d’aventure psychologique à progression lente dans lequel vous transportez des messages des morts afin que leurs âmes puissent enfin reposer en paix. Il est gratuit sur l’Epic Games Store pendant une durée limitée, alors profitez-en avant que cet itinéraire ne se referme définitivement !",
-  "fr-v2|a7dc0a6bee4d055a3c32c5c4fae2e830818f4a95022e1978d97b3816b5f1cc9a": "Sautez dans un jeu adorable ! Bunnyhop est un petit jeu d’aventure convivial à défilement horizontal qui se déroule dans la vallée de Cloverbell, où vous sauterez à travers les quatre saisons en récoltant des légumes frais et en sauvant vos amis lapins. Et en ce moment, vous pouvez l’obtenir gratuitement pour le conserver sur l’Epic Games Store jusqu’au 31 décembre 2026. Alors, ne le laissez pas s’échapper !",
   "steam|Will Glow the Wisp": "Naviguez dans des labyrinthes psychédéliques sur des rythmes électorniques. Imaginez un mélange entre Super Meat Boy et Geometry Wars.",
   "fr-v2|120a3df39310b7c28be3ddd0c4e8b2139cc413e5c602b0a7ca068486bd020d5f": "Obtenez PInlody Midnight Gold gratuitement sur l’Epic Games Store ! PInlody Midnight Gold est un jeu de flipper en 2D.",
   "fr-v2|ec14517c51287bed5da3fd09daf21b18059206a5bd36a74d904e1efe87f35bef": "Téléchargez Wondering Heart gratuitement sur l’Epic Games Store ! Wondering Heart est un jeu de puzzle d’images casual en 2D avec 21 scènes illustrées. Découvrez-le !",
-  "steam|Rulebound": "Rulebound est un jeu incrémental d’horreur surréaliste où votre survie dépend de votre attention. Piégé dans le Vide, jouez à fusionner des disques sur un vieux téléviseur à tube. Achetez des améliorations et forgez 3 Disques d’Or tout en surveillant les entités dans l’ombre.",
   "steam|Mysterious House": "Guidez vos compagnons copieurs dans des puzzles de plateformes et de logique. Utilisez téléporteurs, portes et blocs cassables pour atteindre la sortie de chaque niveau tout en protégeant vos alliés des fosses et des pièges.",
   "steam|My Darkest Witch": "Ma Sorcière la plus sombre est une arène de survie où vous, en tant que mage de l'Ordre de la Lumière, combattez des hordes de monstres hérétiques, essayant de nettoyer la terre de la peste.",
   "steam|ANCIENT EVIL": "Ancient Evil est un jeu de rôle tactique avec des éléments de puzzle dans lequel vous devez passer par des tests cruels et gagner une bataille décisive avec l'ennemi. Utilisez des armes, des armures et des potions, surmontez les pièges et résolvez les défis sur le chemin de la victoire!",
@@ -314,34 +310,6 @@
   },
   {
    "source": "GamerPower",
-   "title": "NIGHTBELL",
-   "store": "itch.io",
-   "url": "https://www.gamerpower.com/open/nightbell-itch-io-giveaway",
-   "image": "https://www.gamerpower.com/offers/1b/6a456f543d3c9.jpg",
-   "price": "$3.99",
-   "start": null,
-   "end": "2026-12-31T23:59:00+00:00",
-   "summary": "Nightbell est un jeu d’horreur à la première personne, se déroulant la veille de Noël du point de vue d’un garçon resté à la maison avec sa mère.",
-   "summary_lang": "fr",
-   "mobile": false,
-   "prime": false
-  },
-  {
-   "source": "GamerPower",
-   "title": "Dire Echo",
-   "store": "itch.io",
-   "url": "https://www.gamerpower.com/open/dire-echo-itchio-giveaway",
-   "image": "https://www.gamerpower.com/offers/1b/6a27eafa35794.jpg",
-   "price": "$5.99",
-   "start": null,
-   "end": "2026-12-31T23:59:00+00:00",
-   "summary": "Dire Echo est un walking simulator d’horreur psychologique qui plonge les joueurs dans l’atmosphère étrange et oppressante de l’espace profond abandonné.",
-   "summary_lang": "fr",
-   "mobile": false,
-   "prime": false
-  },
-  {
-   "source": "GamerPower",
    "title": "Liminal Lane",
    "store": "itch.io",
    "url": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway",
@@ -408,7 +376,7 @@
    "image": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
    "price": "$6.99",
    "start": null,
-   "end": "2026-12-31T23:59:59+00:00",
+   "end": "2027-12-31T23:59:59+00:00",
    "summary": "Téléchargez Madness Inside gratuitement sur Itch.io ! Madness Inside est un simulateur de marche psychologique indépendant dans lequel vous explorez un hôpital psychiatrique.",
    "summary_lang": "fr",
    "mobile": false,
@@ -462,21 +430,6 @@
   },
   {
    "source": "GamerPower",
-   "title": "Bunnyhop",
-   "store": "Epic",
-   "url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
-   "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
-   "price": "$4.99",
-   "start": null,
-   "end": "2026-12-31T23:59:00+00:00",
-   "summary": "Sautez dans un jeu adorable ! Bunnyhop est un petit jeu d’aventure convivial à défilement horizontal qui se déroule dans la vallée de Cloverbell, où vous sauterez à travers les quatre saisons en récoltant des légumes frais et en sauvant vos amis lapins. Et en ce moment, vous pouvez l’obtenir gratuitement pour le conserver sur l’Epic Games Store jusqu’au 31 décembre 2026. Alors, ne le laissez pas s’échapper !",
-   "summary_lang": "fr",
-   "mobile": false,
-   "prime": false,
-   "summary_auto": true
-  },
-  {
-   "source": "GamerPower",
    "title": "Will Glow the Wisp",
    "store": "itch.io",
    "url": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio",
@@ -518,20 +471,6 @@
    "mobile": false,
    "prime": false,
    "summary_auto": true
-  },
-  {
-   "source": "GamerPower",
-   "title": "Rulebound",
-   "store": "itch.io",
-   "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
-   "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
-   "price": "$6.99",
-   "start": null,
-   "end": "2026-12-31T23:59:00+00:00",
-   "summary": "Rulebound est un jeu incrémental d’horreur surréaliste où votre survie dépend de votre attention. Piégé dans le Vide, jouez à fusionner des disques sur un vieux téléviseur à tube. Achetez des améliorations et forgez 3 Disques d’Or tout en surveillant les entités dans l’ombre.",
-   "summary_lang": "fr",
-   "mobile": false,
-   "prime": false
   },
   {
    "source": "GamerPower",
